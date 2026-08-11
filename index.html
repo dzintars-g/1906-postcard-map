@@ -62,9 +62,11 @@
   #popup .msg-translation { font-size: 13px; line-height:1.5; margin-bottom: 12px; padding-left: 8px; border-left: 2px solid #d6c9ab; color:#3a3122; }
   #popup .cap { font-size: 12px; font-weight:700; line-height:1.35; margin-bottom:3px; }
   #popup .note { font-size: 10.5px; color:#5b5240; margin-bottom:6px; }
-  #popup .conf { font-size: 10px; font-weight:700; }
-  #popup .conf.confirmed { color:#2e6b3e; }
-  #popup .conf.inferred { color:#a3671c; }
+  #popup-minimap-wrap { margin-bottom: 10px; }
+  .minimap-label { font-size: 10px; letter-spacing:0.5px; text-transform:uppercase; color:#8a7f68; font-weight:700; margin-bottom:5px; }
+  #popup-minimap { position:relative; width:200px; height:200px; overflow:hidden; border:1px solid #1c1710; border-radius:3px; margin: 0 auto; background:#111; }
+  #popup-minimap-bg { position:absolute; top:0; left:0; background-image:url('images/map.jpg'); background-repeat:no-repeat; }
+  #popup-minimap-svg { position:absolute; top:0; left:0; width:200px; height:200px; pointer-events:none; }
   #overlay-dim { display:none; position:fixed; inset:0; background:rgba(0,0,0,0.4); z-index:25; }
 </style>
 </head>
@@ -91,6 +93,13 @@
     <button id="popup-reverse-btn" onclick="toggleReverse()">See reverse ↻</button>
     <img id="popup-img-back" src="" style="display:none;">
   </div>
+  <div id="popup-minimap-wrap" style="display:none;">
+    <div class="minimap-label">Approximate vantage point</div>
+    <div id="popup-minimap">
+      <div id="popup-minimap-bg"></div>
+      <svg id="popup-minimap-svg" viewBox="0 0 200 200"></svg>
+    </div>
+  </div>
   <div class="sec-tag" id="popup-sec"></div>
   <div id="popup-msg-wrap">
     <div class="lang-tag" id="popup-lang"></div>
@@ -99,7 +108,6 @@
   </div>
   <div class="cap" id="popup-cap"></div>
   <div class="note" id="popup-note"></div>
-  <div class="conf" id="popup-conf"></div>
 </div>
 
 <script>
@@ -232,9 +240,14 @@ function selectCard(id) {
 
   document.getElementById('popup-cap').textContent = c.caption || '';
   document.getElementById('popup-note').textContent = c.note || '';
-  const confEl = document.getElementById('popup-conf');
-  confEl.textContent = c.confidence === 'confirmed' ? '✓ confirmed by caption' : '○ inferred placement';
-  confEl.className = 'conf ' + c.confidence;
+
+  const minimapWrap = document.getElementById('popup-minimap-wrap');
+  if (c.pin) {
+    minimapWrap.style.display = 'block';
+    renderMinimap(c.pin, color);
+  } else {
+    minimapWrap.style.display = 'none';
+  }
 
   document.getElementById('popup').style.display = 'block';
   document.getElementById('overlay-dim').style.display = 'block';
@@ -243,6 +256,33 @@ function selectCard(id) {
   document.querySelectorAll(`[data-card="${id}"]`).forEach(el => el.classList.add('active'));
   const node = document.querySelector(`.tl-node[data-card="${id}"]`);
   if (node) node.scrollIntoView({ behavior:'smooth', inline:'center', block:'nearest' });
+}
+
+function renderMinimap(p, color) {
+  const Z = 3.5; // zoom factor relative to the full 1800x1454 map
+  const boxSize = 200;
+  const bg = document.getElementById('popup-minimap-bg');
+  bg.style.width = (1800 * Z) + 'px';
+  bg.style.height = (1454 * Z) + 'px';
+  bg.style.backgroundSize = (1800 * Z) + 'px ' + (1454 * Z) + 'px';
+  bg.style.left = (-(p.x * Z) + boxSize / 2) + 'px';
+  bg.style.top = (-(p.y * Z) + boxSize / 2) + 'px';
+
+  const svg = document.getElementById('popup-minimap-svg');
+  svg.innerHTML = '';
+  const cx = boxSize / 2, cy = boxSize / 2;
+
+  const path = document.createElementNS('http://www.w3.org/2000/svg', 'path');
+  path.setAttribute('d', conePath(cx, cy, p.angle, p.fov, p.length * Z * 0.55));
+  path.setAttribute('style', `fill:${color}55; stroke:${color}; stroke-width:1.4;`);
+  svg.appendChild(path);
+
+  const circ = document.createElementNS('http://www.w3.org/2000/svg', 'circle');
+  circ.setAttribute('cx', cx);
+  circ.setAttribute('cy', cy);
+  circ.setAttribute('r', 6);
+  circ.setAttribute('style', `fill:${color}; stroke:#fff6e8; stroke-width:1.4;`);
+  svg.appendChild(circ);
 }
 
 function closePopup() {
