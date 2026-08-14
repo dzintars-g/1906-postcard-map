@@ -1,0 +1,32 @@
+[
+  {
+    "id": "01",
+    "order": 1,
+    "section": "quake",
+    "image": "images/01_quake.jpg",
+    "postal_image": "images/01_quake_back-pub.jpg",
+    "language": "German",
+    "message_original": "Example: exact transcription of the handwritten message, in its original language.",
+    "message_translation": "Example: English translation of the above.",
+    "caption": "Example: the printed caption on the card, e.g. '217. Chronicle, Mutual Savings and Call Buildings'",
+    "note": "Optional: publisher, date, or other printed details.",
+    "confidence": "confirmed",
+    "reasoning": "Short note on why the pin sits where it does — e.g. caption states the exact corner, or inferred from a named landmark.",
+    "pin": { "x": 900, "y": 700, "angle": 90, "fov": 14, "length": 130 }
+  },
+  {
+    "id": "02",
+    "order": 2,
+    "section": "fire",
+    "image": "images/02_fire.jpg",
+    "postal_image": null,
+    "language": "English",
+    "message_original": "Example: cards with no published back image just omit postal_image or set it to null — no 'see reverse' toggle appears.",
+    "message_translation": "",
+    "caption": "Example caption",
+    "note": "",
+    "confidence": "inferred",
+    "reasoning": "Example reasoning",
+    "pin": { "x": 1000, "y": 600, "angle": 180, "fov": 14, "length": 130 }
+  }
+]

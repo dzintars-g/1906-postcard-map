@@ -1,0 +1,143 @@
+[
+  {
+    "id": "01",
+    "order": 1,
+    "section": "toll",
+    "image": "images/01_toll.jpg",
+    "postal_image": "images/01_toll_back-pub.jpg",
+    "language": "German",
+    "message_original": "Lieber Oskar u. Familie, Bis heute habe ich noch nichts wieder von Euch gehört habt Ihr gedacht das ich schon todt bin? hättet dreist nur paar zeilen schreiben könn. Seit 4 Tagen bin ich im Hospital werde nächste Tage operirt habe mich colossal Schaden gethan, Seit 3 Tagen regnet es hier etwas was in San Francisco noch nicht da war, das es im Mai noch regnet, ich denke wir sind auf einen andern Platz versetzt worden. Möchte Euch bitten doch bald mal zu schreiben, zwar nach der unten angegebenen Adresse. Ich denke nicht das ich länger wie 3 Wochen im Hospital bin, Jenny wird mir die Briefe hinbringen. Habt Ihr denn viel von unserem Unglück hier gehört? Es ist schrecklich hier. Ich denke ich sehe Euch bald wieder. Diese Ansichtskarte war am Tage wo das Feuer anfing. Begrüsst Euch alle Hugo Jenny - 723 Cappa st.",
+    "message_translation": "Dear Oskar and family, I still haven't heard anything from you yet. Did you think I was already dead? You could easily have just written a few lines. I've been in hospital for four days now; I'm due to have an operation in the next few days. I've suffered a colossal amount of damage. It's been raining a bit here for the last three days, which hasn't happened before in San Francisco — that it still rains in May. I feel as if we been transferred to a different place. I'd like to ask you to write to me soon, using the address given below. I don't think I'll be in hospital for longer than three weeks; Jenny will bring me the letters. Have you heard much about our misfortune here? It's terrible here. I think I'll see you all again soon. This postcard was from the day the fire started. Best wishes to you all, Hugo Jenny - 723 Cappa St.",
+    "caption": "Panorama San Francisco, Taken on First Day of the Fire",
+    "note": "Richard Behrendt, Publisher, San Francisco. Fold-out panoramic postcard — this image shows the photo panel; the handwritten message is on a separate insert page. Mailed from San Francisco to Halle, Germany (see reverse). Translation confirmed with help from r/translator.",
+    "confidence": "inferred",
+    "reasoning": "This is a wide rooftop panorama with no single, confirmed vantage point. Placed near Nob Hill as a plausible elevated location that survived the initial shock and overlooks the burning downtown — open to correction with further research.",
+    "pin": {
+      "x": 1198.4,
+      "y": 446.2,
+      "angle": 100,
+      "fov": 32,
+      "length": 190
+    }
+  },
+  {
+    "id": "02",
+    "order": 2,
+    "section": "toll",
+    "image": "images/02_toll.jpg",
+    "postal_image": null,
+    "language": "English",
+    "message_original": "Lannie is not well & Dr. in bed with a sick head ache. The terrible calamity upset us all.",
+    "message_translation": "",
+    "caption": "Van Ness Avenue, down town, San Francisco, Cal., after earthquake and fire, April 18, 1906",
+    "note": "Publisher: M. Rieder, Pub., Los Angeles, Cal.",
+    "confidence": "inferred",
+    "reasoning": "Caption reads “down town” only, without a cross street. Vantage placed on upper Van Ness Ave. looking south/southeast toward the burned financial district in the distance.",
+    "pin": {
+      "x": 1104.9,
+      "y": 233.7,
+      "angle": 160,
+      "fov": 10,
+      "length": 210
+    }
+  },
+  {
+    "id": "03",
+    "order": 3,
+    "section": "toll",
+    "image": "images/03_toll.jpg",
+    "postal_image": null,
+    "language": "English",
+    "message_original": "Wooster, O. 4-21st 06 — Dear Sister, have you had any news from Howard or Earl? I have tried to wire them but could not get through on account of [the press / address] and War Dept.; isn't it awful to think such a disastrous earthquake should stricken such a fine place. I want you to send me their addresses so if I can get a wire through I will telegraph to find out if they are saved. Also send me Walter's address, go to the PHONE and call up 441 at Wooster if you have any news, I will pay the charges. Write postal or letter here or phone at my expense, you too. — E.J. Cosper",
+    "message_translation": "",
+    "caption": "(No printed caption — plain U.S. Government postal card, no photograph)",
+    "note": "U.S. Government postal stationery (pre-printed 1-cent McKinley postal card), not a privately published postcard.",
+    "confidence": "n/a",
+    "reasoning": "No photograph and no depicted San Francisco scene — intentionally excluded from the map per collector's direction. Included in the Exhibit Sequence only.",
+    "pin": null
+  },
+  {
+    "id": "04",
+    "order": 4,
+    "section": "toll",
+    "image": "images/04_toll.jpg",
+    "postal_image": null,
+    "language": "English",
+    "message_original": "Where are you? I am in Alameda now but send my letter to 2419 Pacific. Love from Julia",
+    "message_translation": "",
+    "caption": "Crocker Mansion, San Francisco, Cal., after earthquake and fire, April 18, 1906",
+    "note": "Publisher: M. Rieder, Pub., Los Angeles, Cal.",
+    "confidence": "confirmed",
+    "reasoning": "The Charles Crocker mansion's Nob Hill site (bounded by California, Taylor, Sacramento, and Jones Streets) is well documented historically, giving this pin higher confidence despite the caption not naming a cross street.",
+    "pin": {
+      "x": 1189.9,
+      "y": 458.9,
+      "angle": 90,
+      "fov": 16,
+      "length": 90
+    }
+  },
+  {
+    "id": "05",
+    "order": 5,
+    "section": "toll",
+    "image": "images/05_toll.jpg",
+    "postal_image": null,
+    "language": "English",
+    "message_original": "We lost all our household goods.",
+    "message_translation": "",
+    "caption": "City Hall, San Francisco, Cal., after the earthquake and fire, April 18, 1906",
+    "note": "Publisher: M. Rieder, Pub., Los Angeles, Cal.",
+    "confidence": "confirmed",
+    "reasoning": "City Hall's historic site (bounded by Larkin, McAllister, Polk, and Grove Streets) is well documented; pin placed facing the building's main approach.",
+    "pin": {
+      "x": 1126.1,
+      "y": 424.9,
+      "angle": 250,
+      "fov": 18,
+      "length": 100
+    }
+  },
+  {
+    "id": "06",
+    "order": 6,
+    "section": "toll",
+    "image": "images/06_toll.jpg",
+    "postal_image": null,
+    "language": "English",
+    "message_original": "Thousands of people are still camped in the Parks. \"Golden Gate\" looks like a tented city.",
+    "message_translation": "",
+    "caption": "Jefferson Square, San Francisco, Cal., at the time of the fire, April 18, 1906",
+    "note": "Publisher: M. Rieder, Pub., Los Angeles, Cal.",
+    "confidence": "confirmed",
+    "reasoning": "Jefferson Square (Eddy/Turk/Gough/Laguna) is a well-documented historic park site named directly in the caption.",
+    "pin": {
+      "x": 1041.1,
+      "y": 446.2,
+      "angle": 120,
+      "fov": 20,
+      "length": 90
+    }
+  },
+  {
+    "id": "07",
+    "order": 7,
+    "section": "toll",
+    "image": "images/07_toll.jpg",
+    "postal_image": null,
+    "language": "English",
+    "message_original": "Alameda, May 4 — We have leased a house here for one year. Emma A. Oliver, 1608 – Santa Clara Ave.",
+    "message_translation": "",
+    "caption": "Grand Ave. from Market St., Hamman bath to left, San Francisco, Cal., after the Earthquake and Fire, April 18, 1906",
+    "note": "Publisher: M. Rieder, Pub., Los Angeles, Cal. Mailed from Alameda, Cal., May 4, 1906; addressed to Miss Jessie M. Priestley, Oakdale, Nebraska. Bears a 2-cent Washington stamp rather than the 1-cent Franklin seen on the other Rieder cards in this collection — postcards only needed 1 cent at this time, so this was mailed at the letter rate, whether by choice or oversight. The postmark's date/time slug was struck upside down relative to the rest of the circular postmark.",
+    "confidence": "confirmed",
+    "reasoning": "\"Grand Ave.\" is very likely a period variant/printer's spelling of Grant Avenue — a documented Hammam Turkish Baths stood on Grant Avenue near Market St, matching \"Hamman bath to left\" in the caption. Pin placed at Market & Grant, facing north.",
+    "pin": {
+      "x": 1274.9,
+      "y": 603.4,
+      "angle": 0,
+      "fov": 14,
+      "length": 130
+    }
+  }
+]
