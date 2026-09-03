@@ -5,11 +5,14 @@ Name each image file: `NN_sectioncode.jpg` (an optional descriptive word after
 the code is fine, e.g. `07_fire_nobhill.jpg` — only the number and the code
 before the first underscore matter).
 
-- **NN** — two-digit exhibit sequence number (01, 02, 03…). This becomes the
-  pin number on the map *and* its position in the "Exhibit Sequence" strip.
-  Number straight through across all sections in the order you want the
-  story to read.
-- **sectioncode** — one of six fixed codes, which also sets the pin/cone color:
+- **NN** — the card's position *within its own chapter* (01, 02, 03…). This
+  number restarts at 01 for each chapter — there's a "01" in every section,
+  and that's expected. It becomes the number shown inside that card's dot on
+  the map and in the Exhibit Sequence strip.
+- **sectioncode** — one of six fixed codes, which also sets the pin/cone color
+  *and* determines where the card falls in the overall Exhibit Sequence.
+  Cards are always ordered chapter-by-chapter in this fixed sequence, then by
+  NN within each chapter — regardless of the order you upload them in:
 
 | Code       | Chapter title              |
 |------------|-----------------------------|
@@ -42,18 +45,25 @@ site/
 ├── data.example.json    ← reference only, shows every field, not read by the page
 └── images/
     ├── map.jpg
-    └── 01_quake.jpg, 02_quake.jpg, ...
+    └── 01_quake.jpg, 02_quake.jpg, 01_toll.jpg, ...
 ```
 
 ## Adding a card
 1. Drop the image in `/images` using the filename convention above.
-2. Copy the block from `data.example.json` into `data.json`, fill in the
-   real values, and remove the "Example:" text.
+2. Copy a block from `data.example.json` into `data.json`, fill in the real
+   values, and remove the "Example:" text. Note that `id` only needs to be
+   unique *within its section* — "01" already exists in several chapters,
+   and that's fine, since the page tracks each card by section + id together.
 3. Commit both changes on GitHub — no code changes needed.
 
-If a card's story position should differ from its exhibit number, just say
-so — `order` in the data file can be changed independently of the `id`/pin
-number.
+There's no manual ordering field to maintain — the page always sorts cards
+by chapter first (in the fixed sequence above), then by `id` within that
+chapter. Inserting a new "fire" card, for instance, will automatically slot
+in between "quake" and "toll" on its own.
+
+Cards with no real depicted scene (a comic illustration, or a plain letter
+with no photograph) should have `"pin": null` — they'll still appear in the
+Exhibit Sequence timeline, just without a map marker.
 
 ## Word document (exhibit review copy)
 Alongside `data.json`, each batch of cards also gets a Word doc for review,

@@ -3,22 +3,51 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Postcard Vantage Points — 1906 SF Earthquake &amp; Fire</title>
+<title>Written in the Wreckage — 1906 SF Earthquake &amp; Fire</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Kalam:wght@400;700&family=Lora:ital,wght@0,500;0,600;0,700;1,500&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
 <style>
   * { box-sizing: border-box; }
-  body { margin:0; font-family: Georgia, 'Times New Roman', serif; background:#2b2620; color:#f0e9dd; }
+  body { margin:0; font-family: 'EB Garamond', Georgia, 'Times New Roman', serif; background:#2b2620; color:#f0e9dd; }
   #app { max-width: 1100px; margin: 0 auto; padding: 14px 14px 30px; }
-  .frame { font-size: 12.5px; color:#b9ad98; text-align:center; margin: 0 0 14px; line-height: 1.5; }
+
+  #exhibit-header { text-align:center; padding: 22px 10px 18px; border-bottom: 1px solid #4a4234; margin-bottom: 16px; }
+  #exhibit-header h1 {
+    font-family: 'Playfair Display', Georgia, serif; font-weight: 800; font-size: 30px;
+    margin: 0 0 8px; color: #f4ecdd; letter-spacing: 0.3px; line-height: 1.2;
+  }
+  #exhibit-header .subtitle {
+    font-family: 'Lora', Georgia, serif; font-style: italic; font-size: 14.5px;
+    color: #cfc4ac; max-width: 520px; margin: 0 auto 10px; line-height: 1.5;
+  }
+  #exhibit-header .byline {
+    font-family: 'EB Garamond', Georgia, serif; font-size: 13px; letter-spacing: 0.5px;
+    text-transform: uppercase; color: #8a7f68;
+  }
+
+  .frame { font-size: 13px; color:#b9ad98; text-align:center; margin: 0 0 14px; line-height: 1.6; }
+  #map-instructions {
+    font-family: 'Lora', Georgia, serif; font-size: 14px; color:#e8dfcd; text-align:center;
+    line-height: 1.6; margin: 0 0 10px; padding: 10px 16px; background: rgba(255,255,255,0.04);
+    border: 1px solid #4a4234; border-radius: 6px;
+  }
+  #map-instructions b { color:#ffb020; font-weight:600; }
 
   /* --- Exhibit Sequence timeline (above map) --- */
-  #timeline-label { font-size: 11px; letter-spacing: 0.5px; text-transform: uppercase; color:#8a7f68; margin: 0 0 6px; text-align:center; }
+  #timeline-label { font-family: 'Lora', Georgia, serif; font-size: 12px; letter-spacing: 1px; text-transform: uppercase; color:#8a7f68; margin: 0 0 6px; text-align:center; font-weight:600; }
   #timeline { display:flex; align-items:flex-start; overflow-x:auto; padding: 4px 6px 14px; }
-  .tl-node { flex: 0 0 auto; display:flex; flex-direction:column; align-items:center; cursor:pointer; padding: 0 13px; position:relative; }
+  .tl-node { flex: 0 0 auto; display:flex; flex-direction:column; align-items:center; cursor:pointer; padding: 0 12px; position:relative; }
   .tl-node:not(:last-child)::after {
-    content:''; position:absolute; top:8px; left:50%; width: 100%; height:2px; background:#4a4234; z-index:0;
+    content:''; position:absolute; top:12px; left:50%; width: 100%; height:2px; background:#4a4234; z-index:0;
   }
-  .tl-dot { width:15px; height:15px; border-radius:50%; border:2px solid #f0e9dd; z-index:1; transition: transform 0.15s ease; }
-  .tl-node:hover .tl-dot, .tl-node.active .tl-dot { transform: scale(1.25); }
+  .tl-dot {
+    width:24px; height:24px; border-radius:50%; border:2px solid #f0e9dd; z-index:1;
+    transition: transform 0.15s ease; display:flex; align-items:center; justify-content:center;
+    font-family:'Lora', Georgia, serif; font-size:11px; font-weight:700; color:#fff6e8;
+    text-shadow: 0 1px 2px rgba(0,0,0,0.55);
+  }
+  .tl-node:hover .tl-dot, .tl-node.active .tl-dot { transform: scale(1.2); }
   .tl-node.active .tl-dot { border-color:#ffb020; }
   .tl-caption { font-size: 9px; color:#b9ad98; max-width: 82px; text-align:center; margin-top:5px; line-height:1.3; }
 
@@ -76,14 +105,14 @@
   #popup-reverse-btn:hover { background:#a3671c; color:#f4ecdd; }
   #popup .close { position:absolute; top:6px; right:12px; cursor:pointer; font-size:22px; color:#5b5240; padding:4px 8px; }
   #popup .close:hover { color:#d63c28; }
-  #popup .sec-tag { font-size:10px; text-transform:uppercase; letter-spacing:0.5px; font-weight:700; margin-bottom:8px; }
-  #popup .lang-tag { font-size: 10px; letter-spacing:0.5px; text-transform:uppercase; color:#a3671c; font-weight:700; margin-bottom:3px; }
-  #popup .msg-original { font-size: 13.5px; font-style: italic; line-height:1.5; margin-bottom: 8px; }
-  #popup .msg-translation { font-size: 13px; line-height:1.5; margin-bottom: 12px; padding-left: 8px; border-left: 2px solid #d6c9ab; color:#3a3122; }
+  #popup .sec-tag { font-family:'Lora', Georgia, serif; font-size:11px; text-transform:uppercase; letter-spacing:0.5px; font-weight:700; margin-bottom:8px; }
+  #popup .lang-tag { font-family:'Lora', Georgia, serif; font-size: 10px; letter-spacing:0.5px; text-transform:uppercase; color:#a3671c; font-weight:700; margin-bottom:3px; }
+  #popup .msg-original { font-family:'Kalam', 'EB Garamond', cursive; font-size: 16px; line-height:1.6; margin-bottom: 8px; }
+  #popup .msg-translation { font-family:'Kalam', 'EB Garamond', cursive; font-size: 15px; line-height:1.6; margin-bottom: 12px; padding-left: 8px; border-left: 2px solid #d6c9ab; color:#3a3122; }
   #popup .cap { font-size: 12px; font-weight:700; line-height:1.35; margin-bottom:3px; }
   #popup .note { font-size: 10.5px; color:#5b5240; margin-bottom:6px; }
   #popup-minimap-wrap { margin-bottom: 10px; }
-  .minimap-label { font-size: 10px; letter-spacing:0.5px; text-transform:uppercase; color:#8a7f68; font-weight:700; margin-bottom:5px; }
+  .minimap-label { font-family:'Lora', Georgia, serif; font-size: 10px; letter-spacing:0.5px; text-transform:uppercase; color:#8a7f68; font-weight:700; margin-bottom:5px; }
   #popup-minimap { position:relative; width:220px; height:220px; overflow:hidden; border:1px solid #1c1710; border-radius:3px; margin: 0 auto; background:#111; }
   #popup-minimap-bg { position:absolute; top:0; left:0; background-image:url('images/map.jpg'); background-repeat:no-repeat; }
   #popup-minimap-svg { position:absolute; top:0; left:0; width:220px; height:220px; pointer-events:none; }
@@ -92,10 +121,21 @@
 </head>
 <body>
 <div id="app">
+  <div id="exhibit-header">
+    <h1>Written in the Wreckage</h1>
+    <p class="subtitle">Disaster Postcards and Personal Testimony from San Francisco's Earthquake and Fire of 1906</p>
+    <p class="byline">By: Dzintars Grinfelds</p>
+  </div>
+
   <p class="frame">Pins mark roughly where each postcard's photo was taken — the full story is on the card itself.</p>
 
   <div id="timeline-label">Exhibit Sequence</div>
   <div id="timeline"></div>
+
+  <p id="map-instructions">
+    <b>To explore the map:</b> pinch with two fingers, scroll, or use the <b>+</b> / <b>&minus;</b> buttons to zoom in.
+    Drag with one finger to look around. Tap a colored dot — or a title in the list above — to open that postcard.
+  </p>
 
   <div id="mapwrap">
     <div id="map-zoom-layer">
@@ -161,8 +201,17 @@ function conePath(cx, cy, angleDeg, halfFov, length) {
   return `M ${cx.toFixed(1)},${cy.toFixed(1)} L ` + pts.join(' L ') + ' Z';
 }
 
+// Fixed narrative order — cards are numbered 01, 02... independently within
+// each chapter, so the exhibit sequence is chapter first, then that number.
+const SECTION_SEQUENCE = ['quake', 'fire', 'toll', 'ruins', 'abroad', 'rebuild'];
+function cardKey(card) { return card.section + '_' + card.id; }
+
 fetch('data.json').then(r => r.json()).then(data => {
-  data.sort((a,b) => a.order - b.order);
+  data.sort((a, b) => {
+    const sa = SECTION_SEQUENCE.indexOf(a.section), sb = SECTION_SEQUENCE.indexOf(b.section);
+    if (sa !== sb) return sa - sb;
+    return parseInt(a.id, 10) - parseInt(b.id, 10);
+  });
 
   const svg = document.getElementById('svg-overlay');
   const timeline = document.getElementById('timeline');
@@ -186,21 +235,22 @@ fetch('data.json').then(r => r.json()).then(data => {
   legend.appendChild(confItem2);
 
   data.forEach(card => {
-    CARDS[card.id] = card;
+    const key = cardKey(card);
+    CARDS[key] = card;
     const color = SECTIONS[card.section].color;
     const p = card.pin;
 
     if (p) {
       const path = document.createElementNS('http://www.w3.org/2000/svg','path');
       path.setAttribute('class', `cone ${card.confidence}`);
-      path.setAttribute('data-card', card.id);
+      path.setAttribute('data-card', key);
       path.setAttribute('style', `fill:${color}55; stroke:${color};`);
       path.setAttribute('d', conePath(p.x, p.y, p.angle, p.fov, p.length));
       svg.appendChild(path);
 
       const circ = document.createElementNS('http://www.w3.org/2000/svg','circle');
       circ.setAttribute('class', 'campos');
-      circ.setAttribute('data-card', card.id);
+      circ.setAttribute('data-card', key);
       circ.setAttribute('style', `fill:${color};`);
       circ.setAttribute('cx', p.x);
       circ.setAttribute('cy', p.y);
@@ -211,7 +261,7 @@ fetch('data.json').then(r => r.json()).then(data => {
       // stay easy to hit even before someone zooms in.
       const hit = document.createElementNS('http://www.w3.org/2000/svg','circle');
       hit.setAttribute('class', 'camhit');
-      hit.setAttribute('data-card', card.id);
+      hit.setAttribute('data-card', key);
       hit.setAttribute('cx', p.x);
       hit.setAttribute('cy', p.y);
       hit.setAttribute('r', 20);
@@ -232,8 +282,8 @@ fetch('data.json').then(r => r.json()).then(data => {
 
     const node = document.createElement('div');
     node.className = 'tl-node';
-    node.setAttribute('data-card', card.id);
-    node.innerHTML = `<div class="tl-dot" style="background:${color}"></div><div class="tl-caption">${card.caption}</div>`;
+    node.setAttribute('data-card', key);
+    node.innerHTML = `<div class="tl-dot" style="background:${color}">${parseInt(card.id, 10)}</div><div class="tl-caption">${card.caption}</div>`;
     timeline.appendChild(node);
   });
 
@@ -250,9 +300,9 @@ fetch('data.json').then(r => r.json()).then(data => {
   // that pin — the easy way in when a pin would be fiddly to tap directly.
   document.querySelectorAll('.tl-node').forEach(el => {
     el.addEventListener('click', e => {
-      const id = e.currentTarget.getAttribute('data-card');
-      selectCard(id);
-      const card = CARDS[id];
+      const key = e.currentTarget.getAttribute('data-card');
+      selectCard(key);
+      const card = CARDS[key];
       if (card && card.pin) flyToPin(card.pin);
     });
   });

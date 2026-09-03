@@ -1,7 +1,6 @@
 [
   {
     "id": "01",
-    "order": 1,
     "section": "quake",
     "image": "images/01_quake.jpg",
     "postal_image": "images/01_quake_back-pub.jpg",
@@ -15,10 +14,9 @@
     "pin": { "x": 900, "y": 700, "angle": 90, "fov": 14, "length": 130 }
   },
   {
-    "id": "02",
-    "order": 2,
-    "section": "fire",
-    "image": "images/02_fire.jpg",
+    "id": "01",
+    "section": "toll",
+    "image": "images/01_toll.jpg",
     "postal_image": null,
     "language": "English",
     "message_original": "Example: cards with no published back image just omit postal_image or set it to null — no 'see reverse' toggle appears.",
@@ -28,5 +26,19 @@
     "confidence": "inferred",
     "reasoning": "Example reasoning",
     "pin": { "x": 1000, "y": 600, "angle": 180, "fov": 14, "length": 130 }
+  },
+  {
+    "id": "02",
+    "section": "toll",
+    "image": "images/02_toll.jpg",
+    "postal_image": null,
+    "language": "English",
+    "message_original": "Example: this card has no depicted scene (a comic, or a plain letter) — set pin to null and it appears in the Exhibit Sequence timeline only, with no map marker.",
+    "message_translation": "",
+    "caption": "Example caption",
+    "note": "",
+    "confidence": "n/a",
+    "reasoning": "No real vantage point to plot.",
+    "pin": null
   }
 ]
