@@ -36,6 +36,18 @@
 
   /* --- Exhibit Sequence timeline (above map) --- */
   #timeline-label { font-family: 'Lora', Georgia, serif; font-size: 12px; letter-spacing: 1px; text-transform: uppercase; color:#8a7f68; margin: 0 0 6px; text-align:center; font-weight:600; }
+
+  #chapter-filter { display:flex; flex-wrap:wrap; justify-content:center; gap:8px; margin: 0 0 16px; }
+  .chapter-pill {
+    font-family: 'Lora', Georgia, serif; font-size: 12px; font-weight:600; color:#e8dfcd;
+    background: rgba(255,255,255,0.05); border: 1.5px solid #4a4234; border-radius: 16px;
+    padding: 6px 14px 6px 10px; cursor:pointer; display:flex; align-items:center; gap:6px;
+    transition: background 0.15s ease, border-color 0.15s ease;
+  }
+  .chapter-pill .swatch { width:9px; height:9px; border-radius:50%; flex:0 0 auto; }
+  .chapter-pill:hover { background: rgba(255,255,255,0.1); }
+  .chapter-pill.active { border-color:#ffb020; background: rgba(255,176,32,0.12); color:#fff6e8; }
+  .chapter-pill.all-pill.active { border-color:#f0e9dd; background: rgba(255,255,255,0.14); }
   #timeline { display:flex; align-items:flex-start; overflow-x:auto; padding: 4px 6px 14px; }
   .tl-node { flex: 0 0 auto; display:flex; flex-direction:column; align-items:center; cursor:pointer; padding: 0 12px; position:relative; }
   .tl-node:not(:last-child)::after {
@@ -97,14 +109,21 @@
     padding:14px 16px 20px; display:none; z-index:30; box-shadow: 0 -8px 26px rgba(0,0,0,0.55);
   }
   #popup img { width:100%; display:block; border:1px solid #1c1710; margin-bottom:10px; border-radius:2px; }
-  #popup-reverse-btn {
+  #popup-reverse-btn, #popup-alt-btn {
     display:block; margin: -4px 0 10px; font-family: Georgia, serif; font-size: 11px;
     background:none; border:1px solid #a3671c; color:#a3671c; border-radius:12px;
     padding: 4px 10px; cursor:pointer;
   }
-  #popup-reverse-btn:hover { background:#a3671c; color:#f4ecdd; }
+  #popup-reverse-btn:hover, #popup-alt-btn:hover { background:#a3671c; color:#f4ecdd; }
   #popup .close { position:absolute; top:6px; right:12px; cursor:pointer; font-size:22px; color:#5b5240; padding:4px 8px; }
   #popup .close:hover { color:#d63c28; }
+  #popup-nav { display:flex; align-items:center; justify-content:center; gap:14px; margin: 2px 0 12px; }
+  .step-btn {
+    width:30px; height:30px; border-radius:50%; border:1.5px solid #1c1710; background:#f4ecdd;
+    color:#1c1710; font-size:15px; cursor:pointer; font-family: Georgia, serif;
+  }
+  .step-btn:hover { background:#1c1710; color:#f4ecdd; }
+  #popup-nav-label { font-family:'Lora', Georgia, serif; font-size: 10.5px; letter-spacing:0.4px; text-transform:uppercase; color:#8a7f68; min-width:130px; text-align:center; }
   #popup .sec-tag { font-family:'Lora', Georgia, serif; font-size:11px; text-transform:uppercase; letter-spacing:0.5px; font-weight:700; margin-bottom:8px; }
   #popup .lang-tag { font-family:'Lora', Georgia, serif; font-size: 10px; letter-spacing:0.5px; text-transform:uppercase; color:#a3671c; font-weight:700; margin-bottom:3px; }
   #popup .msg-original { font-family:'Kalam', 'EB Garamond', cursive; font-size: 16px; line-height:1.6; margin-bottom: 8px; }
@@ -129,11 +148,13 @@
 
   <p class="frame">Pins mark roughly where each postcard's photo was taken — the full story is on the card itself.</p>
 
+  <div id="chapter-filter"></div>
+
   <div id="timeline-label">Exhibit Sequence</div>
   <div id="timeline"></div>
 
   <p id="map-instructions">
-    <b>To explore the map:</b> pinch with two fingers, scroll, or use the <b>+</b> / <b>&minus;</b> buttons to zoom in.
+    <b>To explore the map:</b> tap a chapter above to see just that part of the story, pinch with two fingers, scroll, or use the <b>+</b> / <b>&minus;</b> buttons to zoom in.
     Drag with one finger to look around. Tap a colored dot — or a title in the list above — to open that postcard.
   </p>
 
@@ -156,7 +177,15 @@
 <div id="overlay-dim" onclick="closePopup()"></div>
 <div id="popup">
   <span class="close" onclick="closePopup()">&times;</span>
+  <div id="popup-nav">
+    <button class="step-btn" onclick="stepCard(-1)" title="Previous">&larr;</button>
+    <span id="popup-nav-label"></span>
+    <button class="step-btn" onclick="stepCard(1)" title="Next">&rarr;</button>
+  </div>
   <img id="popup-img" src="">
+  <div id="popup-alt-wrap" style="display:none;">
+    <button id="popup-alt-btn" onclick="toggleAlt()">Turn card ↻</button>
+  </div>
   <div id="popup-reverse-wrap" style="display:none;">
     <button id="popup-reverse-btn" onclick="toggleReverse()">See reverse ↻</button>
     <img id="popup-img-back" src="" style="display:none;">
@@ -206,25 +235,23 @@ function conePath(cx, cy, angleDeg, halfFov, length) {
 const SECTION_SEQUENCE = ['quake', 'fire', 'toll', 'ruins', 'abroad', 'rebuild'];
 function cardKey(card) { return card.section + '_' + card.id; }
 
+let SORTED_DATA = [];
+let activeFilter = null; // null = show every chapter
+
 fetch('data.json').then(r => r.json()).then(data => {
   data.sort((a, b) => {
     const sa = SECTION_SEQUENCE.indexOf(a.section), sb = SECTION_SEQUENCE.indexOf(b.section);
     if (sa !== sb) return sa - sb;
     return parseInt(a.id, 10) - parseInt(b.id, 10);
   });
+  SORTED_DATA = data;
 
   const svg = document.getElementById('svg-overlay');
   const timeline = document.getElementById('timeline');
   const legend = document.getElementById('legend');
+  const chapterFilter = document.getElementById('chapter-filter');
 
-  // Section color legend
-  Object.entries(SECTIONS).forEach(([key, s]) => {
-    const item = document.createElement('div');
-    item.className = 'item';
-    item.innerHTML = `<span class="dot" style="background:${s.color}"></span>${s.label}`;
-    legend.appendChild(item);
-  });
-  const sep = document.createElement('div'); sep.className = 'sep'; legend.appendChild(sep);
+  // Confirmed/inferred key (chapter colors now live in the filter row instead)
   const confItem1 = document.createElement('div');
   confItem1.className = 'item';
   confItem1.innerHTML = `<span class="line"></span> confirmed by caption`;
@@ -233,6 +260,24 @@ fetch('data.json').then(r => r.json()).then(data => {
   confItem2.className = 'item';
   confItem2.innerHTML = `<span class="line dash"></span> inferred from landmarks`;
   legend.appendChild(confItem2);
+
+  // Chapter filter pills double as a table of contents and an on/off switch
+  // for which chapter's pins and timeline entries are currently showing.
+  const chaptersInUse = SECTION_SEQUENCE.filter(key => data.some(c => c.section === key));
+  const allPill = document.createElement('div');
+  allPill.className = 'chapter-pill all-pill active';
+  allPill.textContent = 'All Chapters';
+  allPill.addEventListener('click', () => setFilter(null));
+  chapterFilter.appendChild(allPill);
+  chaptersInUse.forEach(key => {
+    const s = SECTIONS[key];
+    const pill = document.createElement('div');
+    pill.className = 'chapter-pill';
+    pill.setAttribute('data-section', key);
+    pill.innerHTML = `<span class="swatch" style="background:${s.color}"></span>${s.label}`;
+    pill.addEventListener('click', () => setFilter(key));
+    chapterFilter.appendChild(pill);
+  });
 
   data.forEach(card => {
     const key = cardKey(card);
@@ -244,6 +289,7 @@ fetch('data.json').then(r => r.json()).then(data => {
       const path = document.createElementNS('http://www.w3.org/2000/svg','path');
       path.setAttribute('class', `cone ${card.confidence}`);
       path.setAttribute('data-card', key);
+      path.setAttribute('data-section', card.section);
       path.setAttribute('style', `fill:${color}55; stroke:${color};`);
       path.setAttribute('d', conePath(p.x, p.y, p.angle, p.fov, p.length));
       svg.appendChild(path);
@@ -251,6 +297,7 @@ fetch('data.json').then(r => r.json()).then(data => {
       const circ = document.createElementNS('http://www.w3.org/2000/svg','circle');
       circ.setAttribute('class', 'campos');
       circ.setAttribute('data-card', key);
+      circ.setAttribute('data-section', card.section);
       circ.setAttribute('style', `fill:${color};`);
       circ.setAttribute('cx', p.x);
       circ.setAttribute('cy', p.y);
@@ -262,6 +309,7 @@ fetch('data.json').then(r => r.json()).then(data => {
       const hit = document.createElementNS('http://www.w3.org/2000/svg','circle');
       hit.setAttribute('class', 'camhit');
       hit.setAttribute('data-card', key);
+      hit.setAttribute('data-section', card.section);
       hit.setAttribute('cx', p.x);
       hit.setAttribute('cy', p.y);
       hit.setAttribute('r', 20);
@@ -272,6 +320,7 @@ fetch('data.json').then(r => r.json()).then(data => {
 
       const num = document.createElementNS('http://www.w3.org/2000/svg','text');
       num.setAttribute('class','camnum');
+      num.setAttribute('data-section', card.section);
       num.setAttribute('x', p.x);
       num.setAttribute('y', p.y + 0.5);
       num.textContent = parseInt(card.id, 10);
@@ -283,6 +332,7 @@ fetch('data.json').then(r => r.json()).then(data => {
     const node = document.createElement('div');
     node.className = 'tl-node';
     node.setAttribute('data-card', key);
+    node.setAttribute('data-section', card.section);
     node.innerHTML = `<div class="tl-dot" style="background:${color}">${parseInt(card.id, 10)}</div><div class="tl-caption">${card.caption}</div>`;
     timeline.appendChild(node);
   });
@@ -308,6 +358,27 @@ fetch('data.json').then(r => r.json()).then(data => {
   });
 });
 
+function setFilter(section) {
+  activeFilter = section;
+  document.querySelectorAll('.chapter-pill').forEach(p => {
+    const isAll = p.classList.contains('all-pill');
+    p.classList.toggle('active', section === null ? isAll : p.getAttribute('data-section') === section);
+  });
+  document.querySelectorAll('.cone, .campos, .camhit, .camnum, .tl-node').forEach(el => {
+    const show = section === null || el.getAttribute('data-section') === section;
+    el.style.display = show ? '' : 'none';
+  });
+}
+
+function toggleAlt() {
+  const img = document.getElementById('popup-img');
+  const btn = document.getElementById('popup-alt-btn');
+  const showingAlt = img.dataset.showingAlt === '1';
+  img.src = showingAlt ? img.dataset.mainSrc : img.dataset.altSrc;
+  img.dataset.showingAlt = showingAlt ? '0' : '1';
+  btn.textContent = showingAlt ? 'Turn card ↻' : 'Turn back ↻';
+}
+
 function toggleReverse() {
   const front = document.getElementById('popup-img');
   const back = document.getElementById('popup-img-back');
@@ -318,13 +389,46 @@ function toggleReverse() {
   btn.textContent = showingBack ? 'See reverse ↻' : 'See front ↻';
 }
 
+function activeList() {
+  return activeFilter === null ? SORTED_DATA : SORTED_DATA.filter(c => c.section === activeFilter);
+}
+
+function stepCard(delta) {
+  const list = activeList();
+  if (!list.length) return;
+  const currentKey = document.getElementById('popup').dataset.currentKey;
+  let idx = list.findIndex(c => cardKey(c) === currentKey);
+  if (idx === -1) idx = 0; else idx = (idx + delta + list.length) % list.length;
+  const next = list[idx];
+  const key = cardKey(next);
+  selectCard(key);
+  if (next.pin) flyToPin(next.pin);
+}
+
 function selectCard(id) {
   const c = CARDS[id];
   if (!c) return;
   const color = SECTIONS[c.section].color;
+  document.getElementById('popup').dataset.currentKey = id;
+
+  const list = activeList();
+  const idx = list.findIndex(card => cardKey(card) === id);
+  const navLabel = document.getElementById('popup-nav-label');
+  if (idx !== -1) {
+    const scope = activeFilter === null ? 'All Chapters' : SECTIONS[activeFilter].label;
+    navLabel.textContent = `${scope} — ${idx + 1} of ${list.length}`;
+  } else {
+    navLabel.textContent = '';
+  }
 
   document.getElementById('popup-img').src = c.image;
   document.getElementById('popup-img').style.display = 'block';
+  document.getElementById('popup-img').dataset.mainSrc = c.image;
+  document.getElementById('popup-img').dataset.altSrc = c.image_alt || '';
+  document.getElementById('popup-img').dataset.showingAlt = '0';
+  const hasAlt = !!c.image_alt;
+  document.getElementById('popup-alt-wrap').style.display = hasAlt ? 'block' : 'none';
+  document.getElementById('popup-alt-btn').textContent = 'Turn card ↻';
   const hasBack = !!c.postal_image;
   document.getElementById('popup-reverse-wrap').style.display = hasBack ? 'block' : 'none';
   document.getElementById('popup-img-back').src = hasBack ? c.postal_image : '';

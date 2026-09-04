@@ -3,6 +3,7 @@
     "id": "01",
     "section": "quake",
     "image": "images/01_quake.jpg",
+    "image_alt": null,
     "postal_image": "images/01_quake_back-pub.jpg",
     "language": "German",
     "message_original": "Example: exact transcription of the handwritten message, in its original language.",
@@ -17,6 +18,7 @@
     "id": "01",
     "section": "toll",
     "image": "images/01_toll.jpg",
+    "image_alt": null,
     "postal_image": null,
     "language": "English",
     "message_original": "Example: cards with no published back image just omit postal_image or set it to null — no 'see reverse' toggle appears.",
@@ -31,6 +33,7 @@
     "id": "02",
     "section": "toll",
     "image": "images/02_toll.jpg",
+    "image_alt": null,
     "postal_image": null,
     "language": "English",
     "message_original": "Example: this card has no depicted scene (a comic, or a plain letter) — set pin to null and it appears in the Exhibit Sequence timeline only, with no map marker.",
@@ -39,6 +42,21 @@
     "note": "",
     "confidence": "n/a",
     "reasoning": "No real vantage point to plot.",
+    "pin": null
+  },
+  {
+    "id": "07",
+    "section": "toll",
+    "image": "images/07_toll.jpg",
+    "image_alt": "images/07_toll_2.jpg",
+    "postal_image": "images/07_toll_back.jpg",
+    "language": "English",
+    "message_original": "Example: use image_alt when the SAME front was scanned twice in different orientations — e.g. a message that's written partly right-side-up and partly upside-down around a photo. A 'Turn card' button appears in the popup to flip between the two. Only use this for a genuine second scan of the same front; it is unrelated to postal_image, which is always the back of the card.",
+    "message_translation": "",
+    "caption": "Example caption",
+    "note": "",
+    "confidence": "n/a",
+    "reasoning": "Example: a personal portrait card with no depicted SF scene — no pin.",
     "pin": null
   }
 ]
