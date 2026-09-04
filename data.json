@@ -240,5 +240,65 @@
     "confidence": "n/a",
     "reasoning": "No photograph and no depicted San Francisco scene — a personal letter on a plain postal card. No map pin.",
     "pin": null
+  },
+  {
+    "id": "01",
+    "section": "fire",
+    "image": "images/01_fire.jpg",
+    "postal_image": "images/01_fire_back-pub.jpg",
+    "language": "English",
+    "message_original": "Dear Marie, I received your postal and thank you very much. We are all safe from fire and earthquake. This is a small portion of the fire. Love, Helen [surname cut off at card edge]",
+    "message_translation": "",
+    "caption": "San Francisco being consumed by fire, April 18, 1906",
+    "note": "Copyrighted 1906 by the Rieder-Cardinell Co., Los Angeles and Oakland — the address side carries the \"M. Rieder, Pub., Los Angeles, Cal.\" imprint, same publisher relationship noted on the Abroad section's card with this same photograph. This is in fact the identical published view used for Card 01 in Word Reaches the World, just sent to a different recipient. Mailed from San Francisco, June 2, 1906, to Miss Marie Hombold (surname approximate), originally addressed to Chemnitz, Germany, then crossed out and forwarded to Dresden, Germany. Bears a 2-cent Washington stamp (letter rate).",
+    "confidence": "inferred",
+    "reasoning": "Same photograph and same lack of a named cross street as the Abroad section's card using this image — pin placed identically, since it depicts the same vantage.",
+    "pin": {
+      "x": 1220,
+      "y": 430,
+      "angle": 100,
+      "fov": 30,
+      "length": 150
+    }
+  },
+  {
+    "id": "03",
+    "section": "fire",
+    "image": "images/03_fire.jpg",
+    "postal_image": "images/03_fire_back-pub.jpg",
+    "language": "English",
+    "message_original": "All these buildings where [were] blown up to prevent the fire spreading to other parts of city, but it did not help matters very much. Barbara",
+    "message_translation": "",
+    "caption": "Ruins of the Palace and Grand Hotels after the earthquake and fire, April 18, 1906",
+    "note": "Photographer: Charles Weidner, Photographer, San Francisco. Printed in Germany. Mailed over a year after the disaster — postmarked 1907 — from Box 61, Coalinga, California (not San Francisco itself), to Miss Lesley Tabb, Osborne Terrace, Gosforth, Newcastle-on-Tyne, England. A nice example of these disaster cards continuing to circulate as souvenirs well after the event. The message references the deliberate dynamiting of buildings as a firebreak — documented history, though its actual effectiveness (as the writer notes) was limited.",
+    "confidence": "confirmed",
+    "reasoning": "The Palace and Grand Hotels stood at the well-documented corner of Market and New Montgomery Streets.",
+    "pin": {
+      "x": 1368,
+      "y": 608,
+      "angle": 250,
+      "fov": 20,
+      "length": 110
+    }
+  },
+  {
+    "id": "04",
+    "section": "fire",
+    "image": "images/04_fire.jpg",
+    "postal_image": null,
+    "language": "English",
+    "message_original": "118 bodies of earthquake victims were buried here, when the city morgue was burnt. Please exchange. A. Campbell, 504 Buchanan St., S.F. Cal. — Tip Top",
+    "message_translation": "",
+    "caption": "Camping in Portsmouth Square, after the earthquake and fire, April 18, 1906, San Francisco, Cal.",
+    "note": "Publisher: S. Bieber, Publisher, San Francisco. \"Please exchange\" and the pseudonym-style signoff \"Tip Top\" suggest this card was sent through a postcard-collector exchange network rather than to personal family — a distinct, hobbyist angle worth noting for the exhibit. Mailed from San Francisco, July 18, 1906, to Mr. C.C. Andrews, 1314 N. 6th St., Quincy, Illinois. The \"118 bodies\" claim is the writer's own account, not an independently verified figure — worth phrasing in the exhibit as what the sender believed or was told, rather than as a confirmed historical count.",
+    "confidence": "confirmed",
+    "reasoning": "Portsmouth Square is a well-documented historic plaza in the Chinatown/North Beach area.",
+    "pin": {
+      "x": 1330,
+      "y": 510,
+      "angle": 340,
+      "fov": 20,
+      "length": 100
+    }
   }
 ]
