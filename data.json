@@ -316,5 +316,173 @@
     "confidence": "n/a",
     "reasoning": "No specific street or landmark is identifiable in this image — a generic refugee-camp scene rather than a named location. Left off the map rather than guessing at a vantage point.",
     "pin": null
+  },
+  {
+    "id": "01",
+    "section": "rebuild",
+    "image": "images/01_rebuild.jpg",
+    "image_alt": null,
+    "postal_image": null,
+    "language": "English",
+    "message_original": "[H]ello Kid. How's the boy? I'm earthquake proof so am still living [h]ere. [E]verybody? Give my regards to the folks. Bill J.",
+    "message_translation": "",
+    "caption": "Burning Wharfs, San Francisco Bay in Distance. Telegraph Hill to left. April 18th, 1906.",
+    "note": "Publisher: O. Newman, Los Angeles, Cal. Mailed to Chester M. Witbeck, Middleboro, Mass.",
+    "confidence": "confirmed",
+    "reasoning": "Telegraph Hill is a well-documented San Francisco landmark named directly in the caption.",
+    "pin": {
+      "x": 1402,
+      "y": 467,
+      "angle": 60,
+      "fov": 22,
+      "length": 130
+    }
+  },
+  {
+    "id": "02",
+    "section": "rebuild",
+    "image": "images/02_rebuild.jpg",
+    "image_alt": null,
+    "postal_image": null,
+    "language": "English",
+    "message_original": "My dear friends - San Francisco is a wreck-sure. It's a pity. Are rebuilding rapidly tho. Look out for a box [of] oranges will be several days getting there. E. Wessels.",
+    "message_translation": "",
+    "caption": "View of San Francisco, Cal., during the big fire, April 18-20, 1906 (No. 67)",
+    "note": "Copyrighted by the Rieder-Cardinell Co., Los Angeles and Oakland; address side imprint reads M. Rieder, Pub., Los Angeles, Cal. Mailed from San Francisco, June 27, 1906, to Mr. & Mrs. Henry Graf, Washington Ave., Evansville, Indiana.",
+    "confidence": "inferred",
+    "reasoning": "An elevated view of downtown during the fire with no cross street named in the caption.",
+    "pin": {
+      "x": 1250,
+      "y": 480,
+      "angle": 100,
+      "fov": 28,
+      "length": 140
+    }
+  },
+  {
+    "id": "03",
+    "section": "rebuild",
+    "image": "images/03_rebuild.jpg",
+    "image_alt": null,
+    "postal_image": null,
+    "language": "English",
+    "message_original": "Dear Cousin Kate - Haven't heard from you for long time - Hope you [are] well - We are all extremely busy here - Time goes fast. Love to family - Mary L. O'Neal. 251 Frederick St., S.F.",
+    "message_translation": "",
+    "caption": "Palace Hotel with Ruins of Grand Hotel to Left; Monadnock and Call Buildings to Extreme Right. Destruction of San Francisco by Fire, April 18, 1906.",
+    "note": "Publisher: Edw. H. Mitchell, San Francisco (No. 105), 3887 Clay Street. Mailed from San Francisco, October 9, 1906, to Mrs. C.H. Shumway, 534 Chestnut St., Springfield, Mass.",
+    "confidence": "confirmed",
+    "reasoning": "The Palace and Grand Hotels stood at the well-documented corner of Market and New Montgomery Streets, the same location established for the Fire section's Card 03.",
+    "pin": {
+      "x": 1360,
+      "y": 615,
+      "angle": 250,
+      "fov": 20,
+      "length": 110
+    }
+  },
+  {
+    "id": "04",
+    "section": "rebuild",
+    "image": "images/04_rebuild.jpg",
+    "image_alt": null,
+    "postal_image": null,
+    "language": "English",
+    "message_original": "Everything is being rebuilt here with wonderful energy. R.W.Jr. June 22/07",
+    "message_translation": "",
+    "caption": "The terrible fire of April 18, 1906. San Francisco, California. (No. 212)",
+    "note": "Photographer: Charles Weidner, Photographer, San Francisco. Printed in Germany. Mailed from San Francisco, June 22, 1907, to Robert White, M.D., 321 Hanover St., Boston, Mass. — over a year after the disaster, directly commenting on the rebuilding effort.",
+    "confidence": "inferred",
+    "reasoning": "An elevated view of the burning city and surrounding neighborhood with no cross street named in the caption.",
+    "pin": {
+      "x": 1200,
+      "y": 500,
+      "angle": 90,
+      "fov": 26,
+      "length": 130
+    }
+  },
+  {
+    "id": "05",
+    "section": "rebuild",
+    "image": "images/05_rebuild.jpg",
+    "image_alt": null,
+    "postal_image": null,
+    "language": "English",
+    "message_original": "Flood Bldg: gutted by fire. Being rapidly restored. My daughter attended the Lincoln school. A total loss including fine bronze statue of Lincoln. 3-28-'07",
+    "message_translation": "",
+    "caption": "Lincoln School and the New Flood Building at Market and Powell Streets, San Francisco, after the fire, April 18, 1906.",
+    "note": "Copyrighted 1906 by the Rieder-Cardinell Co.; address side imprint reads M. Rieder, Pub., Los Angeles, Cal. Mailed from San Francisco, March 29, 1907, to Armand L. Harris, 508 E. South St., South Bend, Indiana.",
+    "confidence": "confirmed",
+    "reasoning": "Market and Powell Streets are named directly in the caption — a well-documented San Francisco intersection (the Flood Building still stands there today).",
+    "pin": {
+      "x": 1266,
+      "y": 629,
+      "angle": 230,
+      "fov": 16,
+      "length": 100
+    }
+  },
+  {
+    "id": "06",
+    "section": "rebuild",
+    "image": "images/06_rebuild.jpg",
+    "image_alt": null,
+    "postal_image": null,
+    "language": "Welsh (tentative)",
+    "message_original": "[Written in a language that does not appear to be English, French, or German — the grammar markers (e.g. words resembling \"wrthyt,\" \"chdi\") suggest Welsh, and the card is addressed to a Mr. William J. Jones, a very common Welsh surname. Full transcription not yet attempted given low confidence — recommend the same community verification used previously (r/learnwelsh or r/translator) before treating this as confirmed.]",
+    "message_translation": "",
+    "caption": "Ruins of St. Ignatius Church, Van Ness Ave. — San Francisco in Ruins, April 18, 1906. (No. 76 / 109826)",
+    "note": "Publisher: I. Scheff & Bros., San Francisco & Berlin. Mailed from San Francisco, December 5, 1906, to Mr. William J. Jones, Slatington, Eldorado Co., Cal.",
+    "confidence": "confirmed",
+    "reasoning": "St. Ignatius Church's Van Ness Avenue location is well documented historically and named directly in the caption.",
+    "pin": {
+      "x": 1104.9,
+      "y": 509.9,
+      "angle": 340,
+      "fov": 18,
+      "length": 100
+    }
+  },
+  {
+    "id": "07",
+    "section": "rebuild",
+    "image": "images/07_rebuild.jpg",
+    "image_alt": null,
+    "postal_image": null,
+    "language": "English",
+    "message_original": "Where we now shop. [signature uncertain]",
+    "message_translation": "",
+    "caption": "Van Ness Ave., looking north from Geary St., San Francisco, Cal., showing the remodeling of private residences into stores (No. 91)",
+    "note": "Publisher: I. Scheff & Bros., San Francisco & Berlin. Mailed from San Francisco, June 13, 1907, to Miss Pearl Hibbard, 216 Maple Ave., Oak Park, Illinois.",
+    "confidence": "confirmed",
+    "reasoning": "Caption states the exact corner and direction: Van Ness Ave. & Geary St., facing north.",
+    "pin": {
+      "x": 1083.6,
+      "y": 403.7,
+      "angle": 0,
+      "fov": 12,
+      "length": 130
+    }
+  },
+  {
+    "id": "08",
+    "section": "rebuild",
+    "image": "images/08_rebuild.jpg",
+    "image_alt": null,
+    "postal_image": "images/08_rebuild_back-pub.jpg",
+    "language": "English",
+    "message_original": "One year after, taken April 18, 1907. Sent you 2# candy via W.F.& Co. yesterday; mailed your glasses this morning and will write you a long letter from \"Wyn.\" Cannon. Hope me a live hotel Cecil, Weiseh, will be this Tuesday - Tony",
+    "message_translation": "",
+    "caption": "(No printed caption — handwritten \"One year after, taken April 18, 1907\")",
+    "note": "Divided-back postcard (post-1907 style). Postmarked San Francisco, November 21, 1907, to Miss M.M. Burchard, San Ardo, Monterey Co., Cal. — a full year and a half after the disaster, showing substantial rebuilding already underway downtown.",
+    "confidence": "inferred",
+    "reasoning": "An elevated downtown view with no cross street named; the skyline resembles other elevated vantages in this collection, but no landmark confirms an exact position.",
+    "pin": {
+      "x": 1230,
+      "y": 460,
+      "angle": 95,
+      "fov": 24,
+      "length": 130
+    }
   }
 ]
