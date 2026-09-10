@@ -12,18 +12,44 @@
   body { margin:0; font-family: 'EB Garamond', Georgia, 'Times New Roman', serif; background:#2b2620; color:#f0e9dd; }
   #app { max-width: 1100px; margin: 0 auto; padding: 14px 14px 30px; }
 
-  #exhibit-header { text-align:center; padding: 22px 10px 18px; border-bottom: 1px solid #4a4234; margin-bottom: 16px; }
+  #hero {
+    position: relative; width: 100%; height: 46vh; min-height: 300px; max-height: 480px;
+    overflow: hidden; background: #141109;
+  }
+  #hero-carousel { position: absolute; inset: 0; }
+  #hero-carousel img {
+    position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;
+    opacity: 0; transition: opacity 3.5s ease;
+  }
+  #hero-carousel img.active { opacity: 1; }
+  #hero-scrim {
+    position: absolute; inset: 0;
+    background: linear-gradient(180deg, rgba(20,17,9,0.45) 0%, rgba(20,17,9,0.55) 55%, rgba(20,17,9,0.88) 100%);
+  }
+  #exhibit-header {
+    position: relative; z-index: 2; height: 100%;
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    text-align:center; padding: 22px 16px;
+  }
   #exhibit-header h1 {
-    font-family: 'Playfair Display', Georgia, serif; font-weight: 800; font-size: 30px;
-    margin: 0 0 8px; color: #f4ecdd; letter-spacing: 0.3px; line-height: 1.2;
+    font-family: 'Playfair Display', Georgia, serif; font-weight: 800; font-size: 38px;
+    margin: 0 0 10px; color: #f9f4e9; letter-spacing: 0.3px; line-height: 1.2;
+    text-shadow: 0 2px 14px rgba(0,0,0,0.65);
   }
   #exhibit-header .subtitle {
-    font-family: 'Lora', Georgia, serif; font-style: italic; font-size: 14.5px;
-    color: #cfc4ac; max-width: 520px; margin: 0 auto 10px; line-height: 1.5;
+    font-family: 'Lora', Georgia, serif; font-style: italic; font-size: 15.5px;
+    color: #ece3d0; max-width: 560px; margin: 0 auto 12px; line-height: 1.55;
+    text-shadow: 0 1px 8px rgba(0,0,0,0.6);
   }
   #exhibit-header .byline {
     font-family: 'EB Garamond', Georgia, serif; font-size: 13px; letter-spacing: 0.5px;
-    text-transform: uppercase; color: #8a7f68;
+    text-transform: uppercase; color: #cfc4ac;
+    text-shadow: 0 1px 6px rgba(0,0,0,0.6);
+  }
+  @media (max-width: 560px) {
+    #hero { height: 40vh; min-height: 260px; }
+    #exhibit-header h1 { font-size: 28px; }
+    #exhibit-header .subtitle { font-size: 13.5px; }
   }
 
   .frame { font-size: 13px; color:#b9ad98; text-align:center; margin: 0 0 14px; line-height: 1.6; }
@@ -139,13 +165,16 @@
 </style>
 </head>
 <body>
-<div id="app">
+<div id="hero">
+  <div id="hero-carousel"></div>
+  <div id="hero-scrim"></div>
   <div id="exhibit-header">
     <h1>Written in the Wreckage</h1>
     <p class="subtitle">Disaster Postcards and Personal Testimony from San Francisco's Earthquake and Fire of 1906</p>
     <p class="byline">By: Dzintars Grinfelds</p>
   </div>
-
+</div>
+<div id="app">
   <p class="frame">Pins mark roughly where each postcard's photo was taken — the full story is on the card itself.</p>
 
   <div id="chapter-filter"></div>
@@ -219,6 +248,41 @@ const SECTIONS = {
 };
 
 let CARDS = {};
+
+/* ============================================================
+   Hero carousel — a slow, dignified crossfade through a curated
+   handful of cards spanning every chapter. Deliberately gentle:
+   long dwell time, long fade, no motion beyond the fade itself.
+   ============================================================ */
+(function () {
+  const HERO_IMAGES = [
+    'images/01_quake.jpg',
+    'images/04_toll.jpg',
+    'images/03_fire.jpg',
+    'images/06_ruins.jpg',
+    'images/01_abroad.jpg',
+    'images/05_rebuild.jpg',
+    'images/02_quake.jpg',
+    'images/03_ruins.jpg'
+  ];
+  const track = document.getElementById('hero-carousel');
+  if (!track) return;
+  HERO_IMAGES.forEach((src, i) => {
+    const img = document.createElement('img');
+    img.src = src;
+    img.alt = '';
+    if (i === 0) img.classList.add('active');
+    track.appendChild(img);
+  });
+  const imgs = track.querySelectorAll('img');
+  if (imgs.length < 2) return;
+  let idx = 0;
+  setInterval(() => {
+    imgs[idx].classList.remove('active');
+    idx = (idx + 1) % imgs.length;
+    imgs[idx].classList.add('active');
+  }, 6000);
+})();
 
 function conePath(cx, cy, angleDeg, halfFov, length) {
   const steps = 10, start = angleDeg - halfFov, end = angleDeg + halfFov;
