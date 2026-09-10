@@ -271,7 +271,7 @@
     "section": "toll",
     "image": "images/06_toll.jpg",
     "image_alt": null,
-    "postal_image": null,
+    "postal_image": "images/06_toll_back-pub.jpg",
     "language": "English",
     "message_original": "Alameda, May 4 — We have leased a house here for one year. Emma A. Oliver, 1608 – Santa Clara Ave.",
     "message_translation": "",
@@ -483,6 +483,258 @@
       "angle": 95,
       "fov": 24,
       "length": 130
+    }
+  },
+  {
+    "id": "01",
+    "section": "ruins",
+    "image": "images/01_ruins.jpg",
+    "image_alt": null,
+    "postal_image": null,
+    "language": "English",
+    "message_original": "Rec'd your letter. Will send letter as soon as I can find time to write — this is a busy place since the fire. J.F.W.",
+    "message_translation": "",
+    "caption": "General View Southeast from California Street (Nob) Hill. Ruins of Hopkin's Art Institute and Stanford Mansion in Foreground. Destruction of San Francisco by Fire, April 18, 1906.",
+    "note": "Publisher: Edw. H. Mitchell, San Francisco (No. 101). Mailed from Oakland, Cal., May 1906, from 466-8th St., Oakland, to Mrs. John Merritt Marone, 301-11th St. N.E., Washington, D.C.",
+    "confidence": "confirmed",
+    "reasoning": "Caption states the vantage directly — California Street, Nob Hill — the same corner established for several other cards in this collection.",
+    "pin": {
+      "x": 1160,
+      "y": 485,
+      "angle": 80,
+      "fov": 30,
+      "length": 180
+    }
+  },
+  {
+    "id": "02",
+    "section": "ruins",
+    "image": "images/02_ruins.jpg",
+    "image_alt": null,
+    "postal_image": null,
+    "language": "English",
+    "message_original": "Hello Gladys don't let this discourage you in coming out here; you in coming out here is affectionate to remain. Yours affectionately, cousin Ava R. Morrill.",
+    "message_translation": "",
+    "caption": "San Francisco in Flames, April 18, 1906",
+    "note": "Publisher: M. Rieder, Pub., Los Angeles, Cal. Mailed from Stockton, Cal., 1906, to Miss Gladys Cleveland, Prospect St., Marion, Ohio.",
+    "confidence": "inferred",
+    "reasoning": "A dramatic night view of the fire with no cross street or landmark named.",
+    "pin": {
+      "x": 1210,
+      "y": 440,
+      "angle": 95,
+      "fov": 28,
+      "length": 140
+    }
+  },
+  {
+    "id": "03",
+    "section": "ruins",
+    "image": "images/03_ruins.jpg",
+    "image_alt": null,
+    "postal_image": null,
+    "language": "English",
+    "message_original": "M.W.H. — Just visited the ruins of San Francisco. On to L.A. this p.m. San Francisco. Both well. Fine time. J.M.C.",
+    "message_translation": "",
+    "caption": "Looking up Post Street showing St. Francis Hotel after the disaster, April 18, 1906. San Francisco, California.",
+    "note": "Photographer: Charles Weidner, Photographer, San Francisco (No. 217). Printed in Germany. Mailed from San Francisco, November 4, 1906, to Mr. G.F. Hamilton, Burlingham, Sullivan Co., N.Y.",
+    "confidence": "confirmed",
+    "reasoning": "Post Street and the St. Francis Hotel (on Union Square) are named directly in the caption — a well-documented San Francisco landmark.",
+    "pin": {
+      "x": 1296,
+      "y": 574,
+      "angle": 350,
+      "fov": 16,
+      "length": 110
+    }
+  },
+  {
+    "id": "04",
+    "section": "ruins",
+    "image": "images/04_ruins.jpg",
+    "image_alt": null,
+    "postal_image": null,
+    "language": "English",
+    "message_original": "L.A. 7/20. Arrived safe and sound. Spent last Mon in Frisco. The city is practically in ruins. I am in love with this place and the school is elegant. Write and tell me all the D.M. news. Doc.",
+    "message_translation": "",
+    "caption": "Montgomery and California Sts., showing Merchant's Exchange Bldg., San Francisco, Cal., after the fire, April 18-20, 1906",
+    "note": "Publisher: M. Rieder, Pub., Los Angeles, Cal. and Dresden (No. 6034). Mailed from Los Angeles, September 21, 1907, to Clarence M. Overland (surname approximate), Des Moines, Iowa — confirming \"D.M.\" in the message as Des Moines. A pencil note \"C.G.W. Ry Co.\" (likely Chicago Great Western Railway) appears on the back.",
+    "confidence": "confirmed",
+    "reasoning": "Montgomery and California Streets are named directly in the caption — a well-documented Financial District intersection.",
+    "pin": {
+      "x": 1309,
+      "y": 518,
+      "angle": 250,
+      "fov": 16,
+      "length": 100
+    }
+  },
+  {
+    "id": "05",
+    "section": "ruins",
+    "image": "images/05_ruins.jpg",
+    "image_alt": null,
+    "postal_image": null,
+    "language": "English",
+    "message_original": "The destruction is indescribable. No one who has not seen it can form any opinion. Kind regards, A.C.B.",
+    "message_translation": "",
+    "caption": "Ruins Temple Emanuel and surrounding buildings after the fire of April 18-19-20, 1906. San Francisco, Cal.",
+    "note": "Publisher: M. Rieder, Pub., Los Angeles, Cal. Mailed to Mr. Geo. B. Conrad, Temple Iron Co., Box 233, Reading, Pa. No postage stamp is affixed despite the printed \"Place stamp here\" box being otherwise blank — worth a note for the philatelic side of the exhibit. A later collector's inventory code (\"1995 426 RPPC\") appears in pencil, unrelated to the original mailing.",
+    "confidence": "confirmed",
+    "reasoning": "Temple Emanu-El's historic location (then at Sutter and Powell Streets) is well documented and named directly in the caption.",
+    "pin": {
+      "x": 1283,
+      "y": 565,
+      "angle": 340,
+      "fov": 16,
+      "length": 100
+    }
+  },
+  {
+    "id": "06",
+    "section": "ruins",
+    "image": "images/06_ruins.jpg",
+    "image_alt": null,
+    "postal_image": null,
+    "language": "English",
+    "message_original": "Dear Emerson, Aunt Lou saw this very spot. These buildings are all gutted by fire & words simply fail to describe this dreadful calamity. Am glad yet sorry to see it —",
+    "message_translation": "",
+    "caption": "Third Street South from Market. Examiner Building to Left; Call Building to Right, and Aronson Building in Rear, Gutted by Fire, but Walls Uninjured. Destruction of San Francisco by Fire, April 18, 1906.",
+    "note": "Publisher: Edw. H. Mitchell, San Francisco (No. 116). Mailed from San Francisco, July 25, 1906, to Master Emerson Henry, 18th St. & Livingston Ave., Columbus, Ohio.",
+    "confidence": "confirmed",
+    "reasoning": "Third and Market Streets is the same well-documented \"Newspaper Row\" intersection (Call Building, etc.) established very early in this project.",
+    "pin": {
+      "x": 1300,
+      "y": 620,
+      "angle": 60,
+      "fov": 18,
+      "length": 120
+    }
+  },
+  {
+    "id": "09",
+    "section": "rebuild",
+    "image": "images/09_rebuild.jpg",
+    "image_alt": null,
+    "postal_image": null,
+    "language": "English",
+    "message_original": "Dear Miss Morgan, a little disfigured, but still in the ring. — [signature uncertain]",
+    "message_translation": "",
+    "caption": "Washington St. near Custom House, San Francisco. After the fire disaster of April 18, '06.",
+    "note": "Publisher: E.C. Kropp, Publ., Milwaukee (Series A1, No. 2229). Mailed from San Francisco, August 1, 1906, to Miss J. Morgan, care of Sam'l Leask (surname approximate), Santa Cruz, Cal.",
+    "confidence": "confirmed",
+    "reasoning": "Washington Street near the historic U.S. Custom House (Jackson Square area) is a well-documented location, named directly in the caption.",
+    "pin": {
+      "x": 1360,
+      "y": 531,
+      "angle": 40,
+      "fov": 18,
+      "length": 110
+    }
+  },
+  {
+    "id": "07",
+    "section": "ruins",
+    "image": "images/07_ruins.jpg",
+    "image_alt": null,
+    "postal_image": null,
+    "language": "English",
+    "message_original": "The ruins of San Francisco simply beggars description — utter desolation for 7 miles. Geo. P. Todd",
+    "message_translation": "",
+    "caption": "Refugees on the way to Ferry Bldg., after the San Francisco earthquake and fire, April 18, 1906.",
+    "note": "Mailed from San Francisco, July 25, 1906, to Master Emerson Henry, 18th St. & Livingston Ave., Columbus, Ohio — the same recipient and mailing date as this section's Card 06, likely two cards from the same batch sent to a nephew.",
+    "confidence": "confirmed",
+    "reasoning": "The Ferry Building is a well-documented, iconic San Francisco landmark named directly in the caption.",
+    "pin": {
+      "x": 1508,
+      "y": 616,
+      "angle": 340,
+      "fov": 18,
+      "length": 120
+    }
+  },
+  {
+    "id": "08",
+    "section": "ruins",
+    "image": "images/08_ruins.jpg",
+    "image_alt": null,
+    "postal_image": null,
+    "language": "English",
+    "message_original": "Every thing reduced to ashes, brick and scrap iron; nothing more. I have seen it all. M.H.S.",
+    "message_translation": "",
+    "caption": "Grace Church, California St., San Francisco. After the Earthquake & Fire Disaster of April 18, '06.",
+    "note": "Publisher imprint reads “Milwaukee, No. [partially illegible]” — likely E.C. Kropp, consistent with other Milwaukee-published cards in this collection. A small pencil note, “Fairmont Hotel,” appears in the left margin, referencing the neighboring Nob Hill landmark. Mailed from Oakland, Cal., August 18, 1906, to Mr. H.C. Darrell, 17 Dana St., Cambridge, Mass.",
+    "confidence": "confirmed",
+    "reasoning": "Grace Church's California Street, Nob Hill location is well documented and named directly in the caption.",
+    "pin": {
+      "x": 1200,
+      "y": 455,
+      "angle": 75,
+      "fov": 20,
+      "length": 140
+    }
+  },
+  {
+    "id": "09",
+    "section": "ruins",
+    "image": "images/09_ruins.jpg",
+    "image_alt": null,
+    "postal_image": null,
+    "language": "English",
+    "message_original": "Dear Edna, 7/25/1906. $20,000 had been expended on this and now the contractor is suing for the rest — another $20,000. They ought to sue him for it is a total wreck. The house farther [up the street] — temple & masonic hall almost totally ruined also. Expect to leave for Ohio on next Tuesday. Love to all. Horace.",
+    "message_translation": "",
+    "caption": "Temple Beth Israel and Scottish Rites, south side Geary bet. Fillmore and Steiner streets, after Earthquake",
+    "note": "Publisher: S. Bieber, Publisher, San Francisco (same publisher as the City Hall card in Lives Upended). Mailed from San Francisco, July 1906, to Miss Edna Porter, Kirksville, Mo.",
+    "confidence": "confirmed",
+    "reasoning": "Caption gives a precise location — Geary Street between Fillmore and Steiner — in the Western Addition.",
+    "pin": {
+      "x": 970,
+      "y": 404,
+      "angle": 160,
+      "fov": 16,
+      "length": 100
+    }
+  },
+  {
+    "id": "10",
+    "section": "ruins",
+    "image": "images/10_ruins.jpg",
+    "image_alt": null,
+    "postal_image": null,
+    "language": "English",
+    "message_original": "These modern Bldgs stood fire & quake, but were completely gutted inside. Everything from top story down is in the Basement. Fred.",
+    "message_translation": "",
+    "caption": "217. Chronicle, Mutual Savings and Call Buildings.",
+    "note": "Publisher: Richard Behrendt, Publisher, San Francisco. Mailed from Oakland, Cal., July 19, 1906, to Mr. H.S. Hathaway, Box 498, [Providence], R.I.",
+    "confidence": "confirmed",
+    "reasoning": "The Market/Kearny “Newspaper Row” intersection was established very early in this project from this same photograph.",
+    "pin": {
+      "x": 1287.5,
+      "y": 633.2,
+      "angle": 50,
+      "fov": 14,
+      "length": 115
+    }
+  },
+  {
+    "id": "11",
+    "section": "ruins",
+    "image": "images/11_ruins.jpg",
+    "image_alt": null,
+    "postal_image": null,
+    "language": "English",
+    "message_original": "6/11/06. The church is condemned and is being taken down but the mission is being used as a parochial school. Am going to Napa on Thursday for a week. [signature uncertain — possibly A. Morritt]",
+    "message_translation": "",
+    "caption": "Mission Dolores, San Francisco, Cal. Not destroyed by the earthquake and fire of April 18, 1906.",
+    "note": "Copyrighted by the Rieder-Cardinell Co.; address side imprint reads M. Rieder, Pub., Los Angeles, Cal. Mailed from San Francisco, June 12, 1906, to Mrs. A.T. Wells, 4 Arlington Pl., Haverhill, Mass.",
+    "confidence": "confirmed",
+    "reasoning": "Mission Dolores is a well-documented historic landmark at 16th and Dolores Streets — notable here as one of the few structures the caption states survived intact.",
+    "pin": {
+      "x": 1232,
+      "y": 850,
+      "angle": 200,
+      "fov": 18,
+      "length": 100
     }
   }
 ]
