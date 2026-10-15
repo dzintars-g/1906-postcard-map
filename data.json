@@ -402,27 +402,6 @@
     }
   },
   {
-    "id": "05",
-    "section": "rebuild",
-    "image": "images/05_rebuild.jpg",
-    "image_alt": null,
-    "postal_image": null,
-    "language": "English",
-    "message_original": "Flood Bldg: gutted by fire. Being rapidly restored. My daughter attended the Lincoln school. A total loss including fine bronze statue of Lincoln. 3-28-'07",
-    "message_translation": "",
-    "caption": "Lincoln School and the New Flood Building at Market and Powell Streets, San Francisco, after the fire, April 18, 1906.",
-    "note": "Copyrighted 1906 by the Rieder-Cardinell Co.; address side imprint reads M. Rieder, Pub., Los Angeles, Cal. Mailed from San Francisco, March 29, 1907, to Armand L. Harris, 508 E. South St., South Bend, Indiana.",
-    "confidence": "confirmed",
-    "reasoning": "Market and Powell Streets are named directly in the caption — a well-documented San Francisco intersection (the Flood Building still stands there today).",
-    "pin": {
-      "x": 1266,
-      "y": 629,
-      "angle": 230,
-      "fov": 16,
-      "length": 100
-    }
-  },
-  {
     "id": "06",
     "section": "rebuild",
     "image": "images/06_rebuild.jpg",
@@ -483,27 +462,6 @@
       "angle": 95,
       "fov": 24,
       "length": 130
-    }
-  },
-  {
-    "id": "01",
-    "section": "ruins",
-    "image": "images/01_ruins.jpg",
-    "image_alt": null,
-    "postal_image": null,
-    "language": "English",
-    "message_original": "Rec'd your letter. Will send letter as soon as I can find time to write — this is a busy place since the fire. J.F.W.",
-    "message_translation": "",
-    "caption": "General View Southeast from California Street (Nob) Hill. Ruins of Hopkin's Art Institute and Stanford Mansion in Foreground. Destruction of San Francisco by Fire, April 18, 1906.",
-    "note": "Publisher: Edw. H. Mitchell, San Francisco (No. 101). Mailed from Oakland, Cal., May 1906, from 466-8th St., Oakland, to Mrs. John Merritt Marone, 301-11th St. N.E., Washington, D.C.",
-    "confidence": "confirmed",
-    "reasoning": "Caption states the vantage directly — California Street, Nob Hill — the same corner established for several other cards in this collection.",
-    "pin": {
-      "x": 1160,
-      "y": 485,
-      "angle": 80,
-      "fov": 30,
-      "length": 180
     }
   },
   {
@@ -612,27 +570,6 @@
     }
   },
   {
-    "id": "09",
-    "section": "rebuild",
-    "image": "images/09_rebuild.jpg",
-    "image_alt": null,
-    "postal_image": null,
-    "language": "English",
-    "message_original": "Dear Miss Morgan, a little disfigured, but still in the ring. — [signature uncertain]",
-    "message_translation": "",
-    "caption": "Washington St. near Custom House, San Francisco. After the fire disaster of April 18, '06.",
-    "note": "Publisher: E.C. Kropp, Publ., Milwaukee (Series A1, No. 2229). Mailed from San Francisco, August 1, 1906, to Miss J. Morgan, care of Sam'l Leask (surname approximate), Santa Cruz, Cal.",
-    "confidence": "confirmed",
-    "reasoning": "Washington Street near the historic U.S. Custom House (Jackson Square area) is a well-documented location, named directly in the caption.",
-    "pin": {
-      "x": 1360,
-      "y": 531,
-      "angle": 40,
-      "fov": 18,
-      "length": 110
-    }
-  },
-  {
     "id": "07",
     "section": "ruins",
     "image": "images/07_ruins.jpg",
@@ -734,6 +671,69 @@
       "y": 850,
       "angle": 200,
       "fov": 18,
+      "length": 100
+    }
+  },
+  {
+    "id": "10",
+    "section": "rebuild",
+    "image": "images/10_rebuild.jpg",
+    "image_alt": null,
+    "postal_image": null,
+    "language": "English",
+    "message_original": "Dear Cora:— Just to give you some kind of an idea of how poor old S.F. looks but you bet we will stay with her. I will write as soon as I find time. Yours truly, C.T.G. [a small address-style jotting beside the initials is too small to read confidently]",
+    "message_translation": "",
+    "caption": "217. Chronicle, Mutual Savings and Call Buildings.",
+    "note": "Publisher: Richard Behrendt, Publisher, San Francisco (copyright 1906) — the same photograph used for Card 10 in A City in Ruins, here with a different message and recipient. Mailed from Alameda, Cal., about May 30, 1906 (postmark faint), \"via Truckee,\" to Miss Cora Thibault, Hobart Mills, Nevada Co., Calif.; received at Hobart Mills May 31, 1906.",
+    "confidence": "confirmed",
+    "reasoning": "Same “Newspaper Row” view used for the Chronicle/Call Buildings elsewhere in this project; pin is offset a few pixels from the identical-view card in A City in Ruins so both stay tappable.",
+    "pin": {
+      "x": 1299.5,
+      "y": 642.2,
+      "angle": 50,
+      "fov": 14,
+      "length": 115
+    }
+  },
+  {
+    "id": "11",
+    "section": "rebuild",
+    "image": "images/11_rebuild.jpg",
+    "image_alt": null,
+    "postal_image": null,
+    "language": "English",
+    "message_original": "This is how fast the Buildings are going up. Edwin [W.?]",
+    "message_translation": "",
+    "caption": "221. Union Square and St. Francis.",
+    "note": "Publisher: Richard Behrendt, Publisher, San Francisco. Mailed from Oakland, Cal., September 15, 1906, to L.M. Ide, Farrand Organ Co., Detroit, Mich.; received Detroit September 19, 1906. No postage stamp is present in the printed stamp box (it may have been lost or removed, or never affixed) — worth a note for the philatelic side of the exhibit.",
+    "confidence": "confirmed",
+    "reasoning": "Union Square and the St. Francis Hotel are named in the caption and well documented; pin placed on the east side of the square looking west toward the hotel (approximate).",
+    "pin": {
+      "x": 1305,
+      "y": 585,
+      "angle": 280,
+      "fov": 20,
+      "length": 100
+    }
+  },
+  {
+    "id": "12",
+    "section": "ruins",
+    "image": "images/12_ruins.jpg",
+    "image_alt": null,
+    "postal_image": null,
+    "language": "English",
+    "message_original": "Dear Palmer + Helen, No one can describe the suffering we witness out here daily. San Francisco is practically wiped off of the map. Where I was I got a taste of the Earthquake and never want any more of it but thank heavens I was not in Frisco proper. I was near enough but am not hurt in any way. No one can know the condition of this country unless one was here so I won't attempt to describe it. Lacey",
+    "message_translation": "",
+    "caption": "Union Ferry Depot, San Francisco, California.",
+    "note": "Published by E.P. Charlton & Co., San Francisco, Cal. This is an ordinary view card of the Ferry Building with no disaster caption — the writer repurposed it to report on events. Postmarked Sacramento, Cal. (partly legible), April 20, 1906 — just two days after the earthquake — and received in Philadelphia April 24, 1906; addressed to Mr. & Mrs. E.P. Goddard, 1421 N. 13th St., Philadelphia, Penna. (the message opens \"Dear Palmer + Helen,\"). The message is written in alternating lines across the picture.",
+    "confidence": "confirmed",
+    "reasoning": "The Union Ferry Depot (Ferry Building) is named in the caption and is a well-documented landmark; pin placed west of the building looking toward it (approximate).",
+    "pin": {
+      "x": 1470,
+      "y": 598,
+      "angle": 105,
+      "fov": 20,
       "length": 100
     }
   }
