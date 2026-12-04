@@ -77,15 +77,13 @@
   #timeline { display:flex; align-items:flex-start; overflow-x:auto; padding: 4px 6px 14px; }
   .tl-node { flex: 0 0 auto; display:flex; flex-direction:column; align-items:center; cursor:pointer; padding: 0 12px; position:relative; }
   .tl-node:not(:last-child)::after {
-    content:''; position:absolute; top:12px; left:50%; width: 100%; height:2px; background:#4a4234; z-index:0;
+    content:''; position:absolute; top:8px; left:50%; width: 100%; height:2px; background:#4a4234; z-index:0;
   }
   .tl-dot {
-    width:24px; height:24px; border-radius:50%; border:2px solid #f0e9dd; z-index:1;
-    transition: transform 0.15s ease; display:flex; align-items:center; justify-content:center;
-    font-family:'Lora', Georgia, serif; font-size:11px; font-weight:700; color:#fff6e8;
-    text-shadow: 0 1px 2px rgba(0,0,0,0.55);
+    width:16px; height:16px; border-radius:50%; border:2px solid #f0e9dd; z-index:1;
+    transition: transform 0.15s ease;
   }
-  .tl-node:hover .tl-dot, .tl-node.active .tl-dot { transform: scale(1.2); }
+  .tl-node:hover .tl-dot, .tl-node.active .tl-dot { transform: scale(1.3); }
   .tl-node.active .tl-dot { border-color:#ffb020; }
   .tl-caption { font-size: 9px; color:#b9ad98; max-width: 82px; text-align:center; margin-top:5px; line-height:1.3; }
 
@@ -105,7 +103,6 @@
   .campos { pointer-events: none; stroke:#fff6e8; stroke-width:1.6; }
   .campos.active { stroke:#fff; stroke-width: 2.4; }
   .camhit { fill:transparent; pointer-events: all; cursor: pointer; }
-  .camnum { font-size: 10px; font-weight:700; fill:#fff6e8; text-anchor:middle; dominant-baseline: central; pointer-events:none; }
 
   #map-controls { position:absolute; right:8px; bottom:8px; display:flex; flex-direction:column; gap:6px; z-index:6; }
   #map-controls button {
@@ -257,13 +254,13 @@ let CARDS = {};
 (function () {
   const HERO_IMAGES = [
     'images/01_quake.jpg',
-    'images/04_toll.jpg',
     'images/03_fire.jpg',
+    'images/04_toll.jpg',
     'images/06_ruins.jpg',
-    'images/01_abroad.jpg',
-    'images/11_rebuild.jpg',
-    'images/02_quake.jpg',
-    'images/03_ruins.jpg'
+    'images/03_abroad.jpg',
+    'images/05_rebuild.jpg',
+    'images/10_ruins.jpg',
+    'images/09_rebuild.jpg'
   ];
   const track = document.getElementById('hero-carousel');
   if (!track) return;
@@ -365,7 +362,7 @@ fetch('data.json').then(r => r.json()).then(data => {
       circ.setAttribute('style', `fill:${color};`);
       circ.setAttribute('cx', p.x);
       circ.setAttribute('cy', p.y);
-      circ.setAttribute('r', 10);
+      circ.setAttribute('r', 8);
       svg.appendChild(circ);
 
       // Larger invisible tap target, separate from the visible dot, so pins
@@ -381,14 +378,6 @@ fetch('data.json').then(r => r.json()).then(data => {
       title.textContent = card.caption;
       hit.appendChild(title);
       svg.appendChild(hit);
-
-      const num = document.createElementNS('http://www.w3.org/2000/svg','text');
-      num.setAttribute('class','camnum');
-      num.setAttribute('data-section', card.section);
-      num.setAttribute('x', p.x);
-      num.setAttribute('y', p.y + 0.5);
-      num.textContent = parseInt(card.id, 10);
-      svg.appendChild(num);
     }
     // Cards with no "pin" (e.g. text-only artifacts with no depicted scene)
     // simply don't get a map marker — they still appear in the Exhibit Sequence below.
@@ -397,7 +386,7 @@ fetch('data.json').then(r => r.json()).then(data => {
     node.className = 'tl-node';
     node.setAttribute('data-card', key);
     node.setAttribute('data-section', card.section);
-    node.innerHTML = `<div class="tl-dot" style="background:${color}">${parseInt(card.id, 10)}</div><div class="tl-caption">${card.caption}</div>`;
+    node.innerHTML = `<div class="tl-dot" style="background:${color}"></div><div class="tl-caption">${card.caption}</div>`;
     timeline.appendChild(node);
   });
 
@@ -428,7 +417,7 @@ function setFilter(section) {
     const isAll = p.classList.contains('all-pill');
     p.classList.toggle('active', section === null ? isAll : p.getAttribute('data-section') === section);
   });
-  document.querySelectorAll('.cone, .campos, .camhit, .camnum, .tl-node').forEach(el => {
+  document.querySelectorAll('.cone, .campos, .camhit, .tl-node').forEach(el => {
     const show = section === null || el.getAttribute('data-section') === section;
     el.style.display = show ? '' : 'none';
   });

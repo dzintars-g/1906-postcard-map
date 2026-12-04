@@ -34,26 +34,6 @@
     "pin": null
   },
   {
-    "id": "01",
-    "section": "abroad",
-    "image": "images/01_abroad.jpg",
-    "postal_image": "images/01_abroad_back-pub.jpg",
-    "language": "English",
-    "message_original": "My dear; Was so glad you were not here during this awful calamity. Much love from Addie Burckee.",
-    "message_translation": "",
-    "caption": "San Francisco being consumed by fire, April 18, 1906",
-    "note": "Copyrighted 1906 by the Rieder-Cardinell Co., Los Angeles and Oakland — the address side carries the more familiar \"M. Rieder, Pub., Los Angeles, Cal.\" imprint, suggesting Rieder-Cardinell Co. was a related or predecessor name for the same publishing business. Mailed from San Francisco, July 20, 1906, originally addressed to Mrs. B. Converse care of the Comptoir National d'Escompte de Paris (a French bank), Place de l'Opéra, Paris — that address is crossed out and forwarded by hand to a contact in Sarthe, France. A genuinely international, forwarded piece of mail.",
-    "confidence": "inferred",
-    "reasoning": "An elevated view of downtown consumed by smoke, but no specific street or landmark is named in the caption to anchor a precise vantage point.",
-    "pin": {
-      "x": 1220,
-      "y": 430,
-      "angle": 100,
-      "fov": 30,
-      "length": 150
-    }
-  },
-  {
     "id": "02",
     "section": "abroad",
     "image": "images/02_abroad.jpg",
@@ -92,20 +72,6 @@
       "fov": 18,
       "length": 100
     }
-  },
-  {
-    "id": "04",
-    "section": "abroad",
-    "image": "images/04_abroad.jpg",
-    "postal_image": "images/04_abroad_back-pub.jpg",
-    "language": "German",
-    "message_original": "San Francisco, d. 22.9.06. Mein lieber Herr Dinglinger! [The remainder of this letter is in period German Kurrent cursive and has not been fully transcribed — it is a substantial multi-paragraph letter.]",
-    "message_translation": "San Francisco, Sept. 22, 1906. My dear Mr. Dinglinger! [Full translation pending — see note.]",
-    "caption": "(No printed caption — plain U.S. Government postal card, no photograph)",
-    "note": "U.S. Government postal stationery (pre-printed 1-cent McKinley postal card) with an additional 1-cent Franklin stamp added by the sender, for 2 cents total — likely the international/letter rate. Mailed from San Francisco, September 22, 1906, to Regierungsbaumeister (government master builder) Dinglinger, Charlottenburg, Germany. This is a long, dense letter in German Kurrent cursive, written five months after the disaster — similar in difficulty to Card 01 in the Lives Upended section, and likely to need the same kind of specialist review before a full translation is ready.",
-    "confidence": "n/a",
-    "reasoning": "No photograph and no depicted San Francisco scene — a personal letter on a plain postal card. No map pin.",
-    "pin": null
   },
   {
     "id": "01",
@@ -166,21 +132,6 @@
       "fov": 20,
       "length": 100
     }
-  },
-  {
-    "id": "01",
-    "section": "toll",
-    "image": "images/01_toll.jpg",
-    "image_alt": null,
-    "postal_image": null,
-    "language": "English",
-    "message_original": "Wooster, O. 4-21st 06 — Dear Sister, have you had any news from Howard or Earl? I have tried to wire them but could not get through on account of [the press / address] and War Dept.; isn't it awful to think such a disastrous earthquake should stricken such a fine place. I want you to send me their addresses so if I can get a wire through I will telegraph to find out if they are saved. Also send me Walter's address, go to the PHONE and call up 441 at Wooster if you have any news, I will pay the charges. Write postal or letter here or phone at my expense, you too. — E.J. Cosper",
-    "message_translation": "",
-    "caption": "(No printed caption — plain U.S. Government postal card, no photograph)",
-    "note": "U.S. Government postal stationery (pre-printed 1-cent McKinley postal card), not a privately published postcard. Postmarked Wooster, Ohio, April 21, 1906; received Fredericksburg, Wayne Co., Ohio, April 23, 1906.",
-    "confidence": "n/a",
-    "reasoning": "No photograph and no depicted San Francisco scene — no map pin, Exhibit Sequence only.",
-    "pin": null
   },
   {
     "id": "02",
@@ -267,27 +218,6 @@
     }
   },
   {
-    "id": "06",
-    "section": "toll",
-    "image": "images/06_toll.jpg",
-    "image_alt": null,
-    "postal_image": "images/06_toll_back-pub.jpg",
-    "language": "English",
-    "message_original": "Alameda, May 4 — We have leased a house here for one year. Emma A. Oliver, 1608 – Santa Clara Ave.",
-    "message_translation": "",
-    "caption": "Grand Ave. from Market St., Hamman bath to left, San Francisco, Cal., after the Earthquake and Fire, April 18, 1906",
-    "note": "Publisher: M. Rieder, Pub., Los Angeles, Cal. Mailed from Alameda, Cal., May 4, 1906; addressed to Miss Jessie M. Priestley, Oakdale, Nebraska. Bears a 2-cent Washington stamp rather than the 1-cent Franklin seen on other Rieder cards in this collection — postcards only needed 1 cent at the time, so this traveled at the letter rate. The postmark's date/time slug was struck upside down relative to the rest of the circular postmark.",
-    "confidence": "confirmed",
-    "reasoning": "\"Grand Ave.\" is very likely a period variant or printer's spelling of Grant Avenue — a documented Hammam Turkish Baths establishment stood on Grant Avenue near Market St, matching \"Hamman bath to left\" in the caption. Pin placed at Market & Grant, facing north.",
-    "pin": {
-      "x": 1274.9,
-      "y": 603.4,
-      "angle": 0,
-      "fov": 14,
-      "length": 130
-    }
-  },
-  {
     "id": "07",
     "section": "toll",
     "image": "images/07_toll.jpg",
@@ -324,7 +254,7 @@
     "image_alt": null,
     "postal_image": null,
     "language": "English",
-    "message_original": "[H]ello Kid. How's the boy? I'm earthquake proof so am still living [h]ere. [E]verybody? Give my regards to the folks. Bill J.",
+    "message_original": "Hello Kid. How's the boy? I'm earthquake proof so am still living. How is everybody? Give my regards to the folks. Bill J.",
     "message_translation": "",
     "caption": "Burning Wharfs, San Francisco Bay in Distance. Telegraph Hill to left. April 18th, 1906.",
     "note": "Publisher: O. Newman, Los Angeles, Cal. Mailed to Chester M. Witbeck, Middleboro, Mass.",
@@ -345,7 +275,7 @@
     "image_alt": null,
     "postal_image": null,
     "language": "English",
-    "message_original": "My dear friends - San Francisco is a wreck-sure. It's a pity. Are rebuilding rapidly tho. Look out for a box [of] oranges will be several days getting there. E. Wessels.",
+    "message_original": "My dear friends - San Francisco is a wreck-sure. It's a pity. Are rebuilding rapidly tho. Look out for a box of oranges will be several days getting there. E. Wessels.",
     "message_translation": "",
     "caption": "View of San Francisco, Cal., during the big fire, April 18-20, 1906 (No. 67)",
     "note": "Copyrighted by the Rieder-Cardinell Co., Los Angeles and Oakland; address side imprint reads M. Rieder, Pub., Los Angeles, Cal. Mailed from San Francisco, June 27, 1906, to Mr. & Mrs. Henry Graf, Washington Ave., Evansville, Indiana.",
@@ -357,27 +287,6 @@
       "angle": 100,
       "fov": 28,
       "length": 140
-    }
-  },
-  {
-    "id": "03",
-    "section": "rebuild",
-    "image": "images/03_rebuild.jpg",
-    "image_alt": null,
-    "postal_image": null,
-    "language": "English",
-    "message_original": "Dear Cousin Kate - Haven't heard from you for long time - Hope you [are] well - We are all extremely busy here - Time goes fast. Love to family - Mary L. O'Neal. 251 Frederick St., S.F.",
-    "message_translation": "",
-    "caption": "Palace Hotel with Ruins of Grand Hotel to Left; Monadnock and Call Buildings to Extreme Right. Destruction of San Francisco by Fire, April 18, 1906.",
-    "note": "Publisher: Edw. H. Mitchell, San Francisco (No. 105), 3887 Clay Street. Mailed from San Francisco, October 9, 1906, to Mrs. C.H. Shumway, 534 Chestnut St., Springfield, Mass.",
-    "confidence": "confirmed",
-    "reasoning": "The Palace and Grand Hotels stood at the well-documented corner of Market and New Montgomery Streets, the same location established for the Fire section's Card 03.",
-    "pin": {
-      "x": 1360,
-      "y": 615,
-      "angle": 250,
-      "fov": 20,
-      "length": 110
     }
   },
   {
@@ -402,16 +311,16 @@
     }
   },
   {
-    "id": "06",
-    "section": "rebuild",
-    "image": "images/06_rebuild.jpg",
+    "id": "04",
+    "section": "abroad",
+    "image": "images/04_abroad.jpg",
     "image_alt": null,
     "postal_image": null,
-    "language": "Welsh (tentative)",
-    "message_original": "[Written in a language that does not appear to be English, French, or German — the grammar markers (e.g. words resembling \"wrthyt,\" \"chdi\") suggest Welsh, and the card is addressed to a Mr. William J. Jones, a very common Welsh surname. Full transcription not yet attempted given low confidence — recommend the same community verification used previously (r/learnwelsh or r/translator) before treating this as confirmed.]",
-    "message_translation": "",
+    "language": "Welsh",
+    "message_original": "[Welsh original not yet transcribed]",
+    "message_translation": "So I am unable to tell you anything, so I would advise you and Pengroes to stay here until we find out from Jack. Send my regards to VG and that wife he is XXXX. Well here I am having seen many fiascos/San Fransisco(?) and I have been promised a job here ^in XXXXXX^. I haven’t tried the Union(?) yet.",
     "caption": "Ruins of St. Ignatius Church, Van Ness Ave. — San Francisco in Ruins, April 18, 1906. (No. 76 / 109826)",
-    "note": "Publisher: I. Scheff & Bros., San Francisco & Berlin. Mailed from San Francisco, December 5, 1906, to Mr. William J. Jones, Slatington, Eldorado Co., Cal.",
+    "note": "Publisher: I. Scheff & Bros., San Francisco & Berlin. Mailed from San Francisco, December 5, 1906, to Mr. William J. Jones, Slatington, Eldorado Co., Cal. Language identified as Welsh and translated with help from Reddit; XXXX marks words the translators could not read.",
     "confidence": "confirmed",
     "reasoning": "St. Ignatius Church's Van Ness Avenue location is well documented historically and named directly in the caption.",
     "pin": {
@@ -420,27 +329,6 @@
       "angle": 340,
       "fov": 18,
       "length": 100
-    }
-  },
-  {
-    "id": "07",
-    "section": "rebuild",
-    "image": "images/07_rebuild.jpg",
-    "image_alt": null,
-    "postal_image": null,
-    "language": "English",
-    "message_original": "Where we now shop. [signature uncertain]",
-    "message_translation": "",
-    "caption": "Van Ness Ave., looking north from Geary St., San Francisco, Cal., showing the remodeling of private residences into stores (No. 91)",
-    "note": "Publisher: I. Scheff & Bros., San Francisco & Berlin. Mailed from San Francisco, June 13, 1907, to Miss Pearl Hibbard, 216 Maple Ave., Oak Park, Illinois.",
-    "confidence": "confirmed",
-    "reasoning": "Caption states the exact corner and direction: Van Ness Ave. & Geary St., facing north.",
-    "pin": {
-      "x": 1083.6,
-      "y": 403.7,
-      "angle": 0,
-      "fov": 12,
-      "length": 130
     }
   },
   {
@@ -462,27 +350,6 @@
       "angle": 95,
       "fov": 24,
       "length": 130
-    }
-  },
-  {
-    "id": "02",
-    "section": "ruins",
-    "image": "images/02_ruins.jpg",
-    "image_alt": null,
-    "postal_image": null,
-    "language": "English",
-    "message_original": "Hello Gladys don't let this discourage you in coming out here; you in coming out here is affectionate to remain. Yours affectionately, cousin Ava R. Morrill.",
-    "message_translation": "",
-    "caption": "San Francisco in Flames, April 18, 1906",
-    "note": "Publisher: M. Rieder, Pub., Los Angeles, Cal. Mailed from Stockton, Cal., 1906, to Miss Gladys Cleveland, Prospect St., Marion, Ohio.",
-    "confidence": "inferred",
-    "reasoning": "A dramatic night view of the fire with no cross street or landmark named.",
-    "pin": {
-      "x": 1210,
-      "y": 440,
-      "angle": 95,
-      "fov": 28,
-      "length": 140
     }
   },
   {
@@ -675,66 +542,108 @@
     }
   },
   {
-    "id": "10",
-    "section": "rebuild",
-    "image": "images/10_rebuild.jpg",
-    "image_alt": null,
-    "postal_image": null,
-    "language": "English",
-    "message_original": "Dear Cora:— Just to give you some kind of an idea of how poor old S.F. looks but you bet we will stay with her. I will write as soon as I find time. Yours truly, C.T.G. [a small address-style jotting beside the initials is too small to read confidently]",
-    "message_translation": "",
-    "caption": "217. Chronicle, Mutual Savings and Call Buildings.",
-    "note": "Publisher: Richard Behrendt, Publisher, San Francisco (copyright 1906) — the same photograph used for Card 10 in A City in Ruins, here with a different message and recipient. Mailed from Alameda, Cal., about May 30, 1906 (postmark faint), \"via Truckee,\" to Miss Cora Thibault, Hobart Mills, Nevada Co., Calif.; received at Hobart Mills May 31, 1906.",
-    "confidence": "confirmed",
-    "reasoning": "Same “Newspaper Row” view used for the Chronicle/Call Buildings elsewhere in this project; pin is offset a few pixels from the identical-view card in A City in Ruins so both stay tappable.",
-    "pin": {
-      "x": 1299.5,
-      "y": 642.2,
-      "angle": 50,
-      "fov": 14,
-      "length": 115
-    }
-  },
-  {
-    "id": "11",
-    "section": "rebuild",
-    "image": "images/11_rebuild.jpg",
-    "image_alt": null,
-    "postal_image": null,
-    "language": "English",
-    "message_original": "This is how fast the Buildings are going up. Edwin [W.?]",
-    "message_translation": "",
-    "caption": "221. Union Square and St. Francis.",
-    "note": "Publisher: Richard Behrendt, Publisher, San Francisco. Mailed from Oakland, Cal., September 15, 1906, to L.M. Ide, Farrand Organ Co., Detroit, Mich.; received Detroit September 19, 1906. No postage stamp is present in the printed stamp box (it may have been lost or removed, or never affixed) — worth a note for the philatelic side of the exhibit.",
-    "confidence": "confirmed",
-    "reasoning": "Union Square and the St. Francis Hotel are named in the caption and well documented; pin placed on the east side of the square looking west toward the hotel (approximate).",
-    "pin": {
-      "x": 1305,
-      "y": 585,
-      "angle": 280,
-      "fov": 20,
-      "length": 100
-    }
-  },
-  {
-    "id": "12",
+    "id": "01",
     "section": "ruins",
-    "image": "images/12_ruins.jpg",
+    "image": "images/01_ruins.jpg",
     "image_alt": null,
     "postal_image": null,
     "language": "English",
-    "message_original": "Dear Palmer + Helen, No one can describe the suffering we witness out here daily. San Francisco is practically wiped off of the map. Where I was I got a taste of the Earthquake and never want any more of it but thank heavens I was not in Frisco proper. I was near enough but am not hurt in any way. No one can know the condition of this country unless one was here so I won't attempt to describe it. Lacey",
+    "message_original": "Rec'd your letter. Will send letter as soon as I can find time to write — this is a busy place since the fire. J.F.W.",
     "message_translation": "",
-    "caption": "Union Ferry Depot, San Francisco, California.",
-    "note": "Published by E.P. Charlton & Co., San Francisco, Cal. This is an ordinary view card of the Ferry Building with no disaster caption — the writer repurposed it to report on events. Postmarked Sacramento, Cal. (partly legible), April 20, 1906 — just two days after the earthquake — and received in Philadelphia April 24, 1906; addressed to Mr. & Mrs. E.P. Goddard, 1421 N. 13th St., Philadelphia, Penna. (the message opens \"Dear Palmer + Helen,\"). The message is written in alternating lines across the picture.",
+    "caption": "General View Southeast from California Street (Nob) Hill. Ruins of Hopkin's Art Institute and Stanford Mansion in Foreground. Destruction of San Francisco by Fire, April 18, 1906.",
+    "note": "Publisher: Edw. H. Mitchell, San Francisco (card no. 101; the “3857” on the card is Mitchell's address at 3857 Clay Street, not a card number). Mailed May 1906 from 466 8th St., Oakland, to Mrs. John Merritt Marone, 301 11th St. N.E., Washington, D.C.",
     "confidence": "confirmed",
-    "reasoning": "The Union Ferry Depot (Ferry Building) is named in the caption and is a well-documented landmark; pin placed west of the building looking toward it (approximate).",
+    "reasoning": "Caption states the vantage directly — California Street, Nob Hill — the same hill used by several other cards in this collection.",
     "pin": {
-      "x": 1470,
-      "y": 598,
-      "angle": 105,
-      "fov": 20,
+      "x": 1160,
+      "y": 485,
+      "angle": 80,
+      "fov": 30,
+      "length": 180
+    }
+  },
+  {
+    "id": "05",
+    "section": "rebuild",
+    "image": "images/05_rebuild.jpg",
+    "image_alt": null,
+    "postal_image": null,
+    "language": "English",
+    "message_original": "Flood Bldg: gutted by fire. Being rapidly restored. My daughter attended the Lincoln school. A total loss including fine bronze statue of Lincoln. 3-28-'07",
+    "message_translation": "",
+    "caption": "Lincoln School and the New Flood Building at Market and Powell Streets, San Francisco, after the fire, April 18, 1906.",
+    "note": "Copyrighted 1906 by the Rieder-Cardinell Co.; the address side carries the M. Rieder, Pub., Los Angeles imprint. Mailed from San Francisco, March 29, 1907, to Armand L. Harris, 508 E. South St., South Bend, Indiana.",
+    "confidence": "confirmed",
+    "reasoning": "Market and Powell Streets are named directly in the caption — the Flood Building still stands there today.",
+    "pin": {
+      "x": 1266,
+      "y": 629,
+      "angle": 230,
+      "fov": 16,
       "length": 100
+    }
+  },
+  {
+    "id": "09",
+    "section": "rebuild",
+    "image": "images/09_rebuild.jpg",
+    "image_alt": null,
+    "postal_image": null,
+    "language": "English",
+    "message_original": "Dear Miss Morgan, a little disfigured, but still in the ring. — [signature uncertain]",
+    "message_translation": "",
+    "caption": "Washington St. near Custom House, San Francisco. After the fire disaster of April 18, '06.",
+    "note": "Publisher: E.C. Kropp, Publ., Milwaukee (Series A1, no. 2229). Mailed from San Francisco, August 1, 1906, to Miss J. Morgan, care of Sam'l Leask (surname approximate), Santa Cruz, Cal.",
+    "confidence": "confirmed",
+    "reasoning": "Washington Street near the historic U.S. Custom House (Jackson Square area) is named directly in the caption.",
+    "pin": {
+      "x": 1360,
+      "y": 531,
+      "angle": 40,
+      "fov": 18,
+      "length": 110
+    }
+  },
+  {
+    "id": "03",
+    "section": "quake",
+    "image": "images/03_quake.jpg",
+    "image_alt": null,
+    "postal_image": null,
+    "language": "English",
+    "message_original": "Aug 22. 06. This looks much better than Frisco at the present time. A.R.",
+    "message_translation": "",
+    "caption": "San Francisco, California. Looking down Market Street from Call Building.",
+    "note": "Photographed and published by Charles Weidner, San Francisco. Card no. 127. Printed in Germany. Oakland to Lakeport, Cal.; Aug. 23. A pre-earthquake view, used on the exhibit's title page to show the city as it looked before April 18. Image taken from the exhibit PDF — no separate scan has been supplied and the back has not been examined.",
+    "confidence": "confirmed",
+    "reasoning": "Caption names the vantage directly — the Call Building at Market and Third, looking northeast down Market Street toward the Ferry Building.",
+    "pin": {
+      "x": 1280,
+      "y": 640,
+      "angle": 50,
+      "fov": 22,
+      "length": 170
+    }
+  },
+  {
+    "id": "01",
+    "section": "abroad",
+    "image": "images/01_abroad.jpg",
+    "image_alt": null,
+    "postal_image": null,
+    "language": "German",
+    "message_original": "Lieben Onkel u. Familie! Liebe Freunde, habe ich noch nicht wieder vom Brief geschrieben. Ihr gedenkt dass ich schon längst hier — fühlet du nicht nun gezwungen zu schreiben können. Seit 4 Tagen bin ich im Spital,annähernd nächste Tage operiert, heilen nicht rasch, also al werden entlassen. Seit 3 Tagen wenigst ist hier alles meist in San Francisco noch nicht der [meser?], denn ist im [Ober?] noch wenigst, ich denke wir sind einige guten Platz wächst werden. Nächste fünf [?] auf letztml zu schreiben u. zuvor noch das nächsten eingehenden Worte. Ich denke nicht dass ich bin hier nun 3 Monate im Spital hier. Danny wird mir die Einschränkungen [?]. Ihr dann sind von müssen Augenblick hier operiert. Es ist schrecklich hier. Ich denke ich soll fünf [Leute?] meinen. Diese Ansichtskarte [war] einen Tag weiter immer empfing, bezeichnet [...] 723 Cape. St.",
+    "message_translation": "Dear Uncle and family! Dear friends, I have not yet written again by letter. You probably think I have long since been here — you don't feel now forced to be able to write. For 4 days I have been in the hospital, operated on recently, healing slowly, so [waiting] to be discharged. For the past 3 days at least, everything here in San Francisco is still not [normal?]... I think we will find some good place to settle. I never thought I would be here now 3 months in the hospital. Danny will [help me with] the restrictions. You are then... operated on here at any moment. It is terrible here. This postcard was received one day further along, marked [...] 723 Cape St.",
+    "caption": "Panorama San Francisco, Taken on First Day of the Fire.",
+    "note": "Publisher: Richard Behrendt, San Francisco. Double-width fold-out panoramic card, still attached at the fold. Foreign mailing: San Francisco to Germany; paid the 2¢ international rate, with postage due applied in New York at the letter rate because of the amount of text written. May 28. Image taken from the exhibit PDF — the original scan is no longer in this workspace.",
+    "confidence": "inferred",
+    "reasoning": "A wide rooftop panorama with no single confirmed vantage point; placed near Nob Hill as a plausible elevated position overlooking the burning downtown.",
+    "pin": {
+      "x": 1198.4,
+      "y": 446.2,
+      "angle": 100,
+      "fov": 32,
+      "length": 190
     }
   }
 ]
