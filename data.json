@@ -1,5 +1,42 @@
 [
   {
+    "id": "03",
+    "section": "quake",
+    "image": "images/03_quake.jpg",
+    "image_alt": null,
+    "postal_image": null,
+    "language": "English",
+    "message_original": "Aug 22. 06. This looks much better than Frisco at the present time. A.R.",
+    "message_translation": "",
+    "caption": "San Francisco, California. Looking down Market Street from Call Building.",
+    "note": "Photographed and published by Charles Weidner, San Francisco. Card no. 127. Printed in Germany. Oakland to Lakeport, Cal.; Aug. 23. A pre-earthquake view, used on the exhibit's title page to show the city as it looked before April 18. Image taken from the exhibit PDF — no separate scan has been supplied and the back has not been examined.",
+    "confidence": "confirmed",
+    "reasoning": "Caption names the vantage directly — the Call Building at Market and Third, looking northeast down Market Street toward the Ferry Building.",
+    "pin": {
+      "x": 1280,
+      "y": 640,
+      "angle": 50,
+      "fov": 22,
+      "length": 170
+    },
+    "order": 1
+  },
+  {
+    "id": "02",
+    "section": "quake",
+    "image": "images/02_quake.jpg",
+    "postal_image": null,
+    "language": "English",
+    "message_original": "[Place name uncertain] June 21, '06 — Why don't you write? This would have woke you up surely. Albert Hautt.",
+    "message_translation": "",
+    "caption": "San Francisco, April 18th, 1906, Time: 5:15 A.M. (comic illustration)",
+    "note": "Copyright 1906 by B.K. Leach — a satirical/comic postcard rather than a photographic one, showing a startled figure leaping from bed, a top-hatted man who assumes he's drunk (\"Ev'rything's got a jag on!\"), and a dog remarking \"Gee! this is worse than Fourth of July.\" Printed back reads \"Souvenir Mailing Card,\" a generic pre-divided-back style with no publisher imprint on the address side. Mailed from San Francisco, June 29, 1906, to Mr. Gus. Schwarz, 26 Blackwell St., Cleveland, Ohio.",
+    "confidence": "n/a",
+    "reasoning": "This is a comic illustration, not a photograph of an actual place — there is no real vantage point to plot. Included in the Exhibit Sequence only, no map pin.",
+    "pin": null,
+    "order": 2
+  },
+  {
     "id": "01",
     "section": "quake",
     "image": "images/01_quake.jpg",
@@ -17,61 +54,8 @@
       "angle": 70,
       "fov": 30,
       "length": 160
-    }
-  },
-  {
-    "id": "02",
-    "section": "quake",
-    "image": "images/02_quake.jpg",
-    "postal_image": null,
-    "language": "English",
-    "message_original": "[Place name uncertain] June 21, '06 — Why don't you write? This would have woke you up surely. Albert Hautt.",
-    "message_translation": "",
-    "caption": "San Francisco, April 18th, 1906, Time: 5:15 A.M. (comic illustration)",
-    "note": "Copyright 1906 by B.K. Leach — a satirical/comic postcard rather than a photographic one, showing a startled figure leaping from bed, a top-hatted man who assumes he's drunk (\"Ev'rything's got a jag on!\"), and a dog remarking \"Gee! this is worse than Fourth of July.\" Printed back reads \"Souvenir Mailing Card,\" a generic pre-divided-back style with no publisher imprint on the address side. Mailed from San Francisco, June 29, 1906, to Mr. Gus. Schwarz, 26 Blackwell St., Cleveland, Ohio.",
-    "confidence": "n/a",
-    "reasoning": "This is a comic illustration, not a photograph of an actual place — there is no real vantage point to plot. Included in the Exhibit Sequence only, no map pin.",
-    "pin": null
-  },
-  {
-    "id": "02",
-    "section": "abroad",
-    "image": "images/02_abroad.jpg",
-    "postal_image": null,
-    "language": "French",
-    "message_original": "Nous venons de visiter Frisco. C'est très interessant. 1/3 de la ville est en ruine. Bonjour à Mme Duverne. H. Duval",
-    "message_translation": "We just visited Frisco. It's very interesting. A third of the city is in ruins. Regards to Mrs. Duverne. H. Duval",
-    "caption": "Lick House Entrance, Bullock & Jones Building & San Francisco Savings Union after the great fire of April 18th 1906",
-    "note": "Publisher: Richard Behrendt, Publisher, San Francisco (card no. 274), printed in Germany. Mailed from San Francisco to Monsieur O. Duceux (surname uncertain), Rue St. Gilles, Albertville, Somme, France — a French visitor's own account of touring the ruins, sent home. Bears a 2-cent Washington stamp (letter rate).",
-    "confidence": "confirmed",
-    "reasoning": "The Lick House was a well-documented hotel on Montgomery Street between Post and Sutter; pin placed at that historic address.",
-    "pin": {
-      "x": 1296,
-      "y": 510,
-      "angle": 0,
-      "fov": 16,
-      "length": 110
-    }
-  },
-  {
-    "id": "03",
-    "section": "abroad",
-    "image": "images/03_abroad.jpg",
-    "postal_image": null,
-    "language": "French",
-    "message_original": "Voilà mon cher cousin et cousine, c'est parmi ces ruines que je me balade tous les jours, aveuglé par la poussière. Envoie-moi un mot et n'oublie pas de me dire qui est la jeune fille qui m'attend au beau pays de Brignoles. À bientôt. [signature uncertain — possibly J. Homs]",
-    "message_translation": "Here I am, my dear cousin(s) — it's among these ruins that I stroll every day, blinded by the dust. Send me a note and don't forget to tell me who is the young girl waiting for me in the beautiful land of Brignoles. See you soon. [signature uncertain]",
-    "caption": "The Donohue Fountain, San Francisco, Cal., after the earthquake and fire, April 18, 1906",
-    "note": "Publisher: M. Rieder, Pub., Los Angeles, Cal. A stamp reading \"Consulat de France, San Francisco\" is printed/applied on the front — a distinctive French-consulate connection worth highlighting. Mailed from Vallejo, Cal., May 13, 1906, to Monsieur Y. [surname uncertain], Constructeur de Voitures, Pontrieux, Côtes-du-Nord, France. The postage stamp appears to have been removed from the back at some point, a common fate for collectible stamps.",
-    "confidence": "confirmed",
-    "reasoning": "The Donahue Monument (\"Mechanics Monument\") stood at the well-documented intersection of Market, Battery, and Bush Streets.",
-    "pin": {
-      "x": 1402,
-      "y": 574,
-      "angle": 200,
-      "fov": 18,
-      "length": 100
-    }
+    },
+    "order": 3
   },
   {
     "id": "01",
@@ -91,7 +75,8 @@
       "angle": 100,
       "fov": 30,
       "length": 150
-    }
+    },
+    "order": 1
   },
   {
     "id": "03",
@@ -111,7 +96,8 @@
       "angle": 250,
       "fov": 20,
       "length": 110
-    }
+    },
+    "order": 2
   },
   {
     "id": "04",
@@ -131,7 +117,8 @@
       "angle": 340,
       "fov": 20,
       "length": 100
-    }
+    },
+    "order": 3
   },
   {
     "id": "02",
@@ -152,7 +139,8 @@
       "angle": 160,
       "fov": 10,
       "length": 210
-    }
+    },
+    "order": 1
   },
   {
     "id": "03",
@@ -173,7 +161,8 @@
       "angle": 250,
       "fov": 18,
       "length": 100
-    }
+    },
+    "order": 2
   },
   {
     "id": "04",
@@ -194,7 +183,8 @@
       "angle": 120,
       "fov": 20,
       "length": 90
-    }
+    },
+    "order": 3
   },
   {
     "id": "05",
@@ -215,7 +205,8 @@
       "angle": 90,
       "fov": 16,
       "length": 90
-    }
+    },
+    "order": 4
   },
   {
     "id": "07",
@@ -230,7 +221,8 @@
     "note": "This is a real photo postcard (continuous-tone photographic print, no halftone dot pattern, unlike the published view-cards elsewhere in this collection) — a personal portrait rather than a purchased scenic view. The handwritten message wraps around the portrait in two directions, requiring the card to be turned upside down partway through reading, which is why two scans of the same front are provided (use the \"Turn card\" toggle). Mailed from New York, July 1906, to Mr. Theo. H. Hartmann, Blairstown, New Jersey. A secondhand account: the writer's houseguest, not the writer, was the one \"driven out\" of San Francisco.",
     "confidence": "n/a",
     "reasoning": "A personal photographic portrait, not a view of any San Francisco location — no map pin.",
-    "pin": null
+    "pin": null,
+    "order": 5
   },
   {
     "id": "08",
@@ -245,301 +237,8 @@
     "note": "Publisher: M. Rieder, Pub., Los Angeles, Cal. Postal route: mailed from Redlands, Cal., May 12, 1906; addressed to James Lloyds, Prospect, Ohio. A nice civic-relief detail: the note states Redlands (a Southern California town, not San Francisco itself) raised $1,800 for earthquake relief — a reminder that the disaster's toll extended well beyond the city limits.",
     "confidence": "n/a",
     "reasoning": "No specific street or landmark is identifiable in this image — a generic refugee-camp scene rather than a named location. Left off the map rather than guessing at a vantage point.",
-    "pin": null
-  },
-  {
-    "id": "01",
-    "section": "rebuild",
-    "image": "images/01_rebuild.jpg",
-    "image_alt": null,
-    "postal_image": null,
-    "language": "English",
-    "message_original": "Hello Kid. How's the boy? I'm earthquake proof so am still living. How is everybody? Give my regards to the folks. Bill J.",
-    "message_translation": "",
-    "caption": "Burning Wharfs, San Francisco Bay in Distance. Telegraph Hill to left. April 18th, 1906.",
-    "note": "Publisher: O. Newman, Los Angeles, Cal. Mailed to Chester M. Witbeck, Middleboro, Mass.",
-    "confidence": "confirmed",
-    "reasoning": "Telegraph Hill is a well-documented San Francisco landmark named directly in the caption.",
-    "pin": {
-      "x": 1402,
-      "y": 467,
-      "angle": 60,
-      "fov": 22,
-      "length": 130
-    }
-  },
-  {
-    "id": "02",
-    "section": "rebuild",
-    "image": "images/02_rebuild.jpg",
-    "image_alt": null,
-    "postal_image": null,
-    "language": "English",
-    "message_original": "My dear friends - San Francisco is a wreck-sure. It's a pity. Are rebuilding rapidly tho. Look out for a box of oranges will be several days getting there. E. Wessels.",
-    "message_translation": "",
-    "caption": "View of San Francisco, Cal., during the big fire, April 18-20, 1906 (No. 67)",
-    "note": "Copyrighted by the Rieder-Cardinell Co., Los Angeles and Oakland; address side imprint reads M. Rieder, Pub., Los Angeles, Cal. Mailed from San Francisco, June 27, 1906, to Mr. & Mrs. Henry Graf, Washington Ave., Evansville, Indiana.",
-    "confidence": "inferred",
-    "reasoning": "An elevated view of downtown during the fire with no cross street named in the caption.",
-    "pin": {
-      "x": 1250,
-      "y": 480,
-      "angle": 100,
-      "fov": 28,
-      "length": 140
-    }
-  },
-  {
-    "id": "04",
-    "section": "rebuild",
-    "image": "images/04_rebuild.jpg",
-    "image_alt": null,
-    "postal_image": null,
-    "language": "English",
-    "message_original": "Everything is being rebuilt here with wonderful energy. R.W.Jr. June 22/07",
-    "message_translation": "",
-    "caption": "The terrible fire of April 18, 1906. San Francisco, California. (No. 212)",
-    "note": "Photographer: Charles Weidner, Photographer, San Francisco. Printed in Germany. Mailed from San Francisco, June 22, 1907, to Robert White, M.D., 321 Hanover St., Boston, Mass. — over a year after the disaster, directly commenting on the rebuilding effort.",
-    "confidence": "inferred",
-    "reasoning": "An elevated view of the burning city and surrounding neighborhood with no cross street named in the caption.",
-    "pin": {
-      "x": 1200,
-      "y": 500,
-      "angle": 90,
-      "fov": 26,
-      "length": 130
-    }
-  },
-  {
-    "id": "04",
-    "section": "abroad",
-    "image": "images/04_abroad.jpg",
-    "image_alt": null,
-    "postal_image": null,
-    "language": "Welsh",
-    "message_original": "[Welsh original not yet transcribed]",
-    "message_translation": "So I am unable to tell you anything, so I would advise you and Pengroes to stay here until we find out from Jack. Send my regards to VG and that wife he is XXXX. Well here I am having seen many fiascos/San Fransisco(?) and I have been promised a job here ^in XXXXXX^. I haven’t tried the Union(?) yet.",
-    "caption": "Ruins of St. Ignatius Church, Van Ness Ave. — San Francisco in Ruins, April 18, 1906. (No. 76 / 109826)",
-    "note": "Publisher: I. Scheff & Bros., San Francisco & Berlin. Mailed from San Francisco, December 5, 1906, to Mr. William J. Jones, Slatington, Eldorado Co., Cal. Language identified as Welsh and translated with help from Reddit; XXXX marks words the translators could not read.",
-    "confidence": "confirmed",
-    "reasoning": "St. Ignatius Church's Van Ness Avenue location is well documented historically and named directly in the caption.",
-    "pin": {
-      "x": 1104.9,
-      "y": 509.9,
-      "angle": 340,
-      "fov": 18,
-      "length": 100
-    }
-  },
-  {
-    "id": "08",
-    "section": "rebuild",
-    "image": "images/08_rebuild.jpg",
-    "image_alt": null,
-    "postal_image": "images/08_rebuild_back-pub.jpg",
-    "language": "English",
-    "message_original": "One year after, taken April 18, 1907. Sent you 2# candy via W.F.& Co. yesterday; mailed your glasses this morning and will write you a long letter from \"Wyn.\" Cannon. Hope me a live hotel Cecil, Weiseh, will be this Tuesday - Tony",
-    "message_translation": "",
-    "caption": "(No printed caption — handwritten \"One year after, taken April 18, 1907\")",
-    "note": "Divided-back postcard (post-1907 style). Postmarked San Francisco, November 21, 1907, to Miss M.M. Burchard, San Ardo, Monterey Co., Cal. — a full year and a half after the disaster, showing substantial rebuilding already underway downtown.",
-    "confidence": "inferred",
-    "reasoning": "An elevated downtown view with no cross street named; the skyline resembles other elevated vantages in this collection, but no landmark confirms an exact position.",
-    "pin": {
-      "x": 1230,
-      "y": 460,
-      "angle": 95,
-      "fov": 24,
-      "length": 130
-    }
-  },
-  {
-    "id": "03",
-    "section": "ruins",
-    "image": "images/03_ruins.jpg",
-    "image_alt": null,
-    "postal_image": null,
-    "language": "English",
-    "message_original": "M.W.H. — Just visited the ruins of San Francisco. On to L.A. this p.m. San Francisco. Both well. Fine time. J.M.C.",
-    "message_translation": "",
-    "caption": "Looking up Post Street showing St. Francis Hotel after the disaster, April 18, 1906. San Francisco, California.",
-    "note": "Photographer: Charles Weidner, Photographer, San Francisco (No. 217). Printed in Germany. Mailed from San Francisco, November 4, 1906, to Mr. G.F. Hamilton, Burlingham, Sullivan Co., N.Y.",
-    "confidence": "confirmed",
-    "reasoning": "Post Street and the St. Francis Hotel (on Union Square) are named directly in the caption — a well-documented San Francisco landmark.",
-    "pin": {
-      "x": 1296,
-      "y": 574,
-      "angle": 350,
-      "fov": 16,
-      "length": 110
-    }
-  },
-  {
-    "id": "04",
-    "section": "ruins",
-    "image": "images/04_ruins.jpg",
-    "image_alt": null,
-    "postal_image": null,
-    "language": "English",
-    "message_original": "L.A. 7/20. Arrived safe and sound. Spent last Mon in Frisco. The city is practically in ruins. I am in love with this place and the school is elegant. Write and tell me all the D.M. news. Doc.",
-    "message_translation": "",
-    "caption": "Montgomery and California Sts., showing Merchant's Exchange Bldg., San Francisco, Cal., after the fire, April 18-20, 1906",
-    "note": "Publisher: M. Rieder, Pub., Los Angeles, Cal. and Dresden (No. 6034). Mailed from Los Angeles, September 21, 1907, to Clarence M. Overland (surname approximate), Des Moines, Iowa — confirming \"D.M.\" in the message as Des Moines. A pencil note \"C.G.W. Ry Co.\" (likely Chicago Great Western Railway) appears on the back.",
-    "confidence": "confirmed",
-    "reasoning": "Montgomery and California Streets are named directly in the caption — a well-documented Financial District intersection.",
-    "pin": {
-      "x": 1309,
-      "y": 518,
-      "angle": 250,
-      "fov": 16,
-      "length": 100
-    }
-  },
-  {
-    "id": "05",
-    "section": "ruins",
-    "image": "images/05_ruins.jpg",
-    "image_alt": null,
-    "postal_image": null,
-    "language": "English",
-    "message_original": "The destruction is indescribable. No one who has not seen it can form any opinion. Kind regards, A.C.B.",
-    "message_translation": "",
-    "caption": "Ruins Temple Emanuel and surrounding buildings after the fire of April 18-19-20, 1906. San Francisco, Cal.",
-    "note": "Publisher: M. Rieder, Pub., Los Angeles, Cal. Mailed to Mr. Geo. B. Conrad, Temple Iron Co., Box 233, Reading, Pa. No postage stamp is affixed despite the printed \"Place stamp here\" box being otherwise blank — worth a note for the philatelic side of the exhibit. A later collector's inventory code (\"1995 426 RPPC\") appears in pencil, unrelated to the original mailing.",
-    "confidence": "confirmed",
-    "reasoning": "Temple Emanu-El's historic location (then at Sutter and Powell Streets) is well documented and named directly in the caption.",
-    "pin": {
-      "x": 1283,
-      "y": 565,
-      "angle": 340,
-      "fov": 16,
-      "length": 100
-    }
-  },
-  {
-    "id": "06",
-    "section": "ruins",
-    "image": "images/06_ruins.jpg",
-    "image_alt": null,
-    "postal_image": null,
-    "language": "English",
-    "message_original": "Dear Emerson, Aunt Lou saw this very spot. These buildings are all gutted by fire & words simply fail to describe this dreadful calamity. Am glad yet sorry to see it —",
-    "message_translation": "",
-    "caption": "Third Street South from Market. Examiner Building to Left; Call Building to Right, and Aronson Building in Rear, Gutted by Fire, but Walls Uninjured. Destruction of San Francisco by Fire, April 18, 1906.",
-    "note": "Publisher: Edw. H. Mitchell, San Francisco (No. 116). Mailed from San Francisco, July 25, 1906, to Master Emerson Henry, 18th St. & Livingston Ave., Columbus, Ohio.",
-    "confidence": "confirmed",
-    "reasoning": "Third and Market Streets is the same well-documented \"Newspaper Row\" intersection (Call Building, etc.) established very early in this project.",
-    "pin": {
-      "x": 1300,
-      "y": 620,
-      "angle": 60,
-      "fov": 18,
-      "length": 120
-    }
-  },
-  {
-    "id": "07",
-    "section": "ruins",
-    "image": "images/07_ruins.jpg",
-    "image_alt": null,
-    "postal_image": null,
-    "language": "English",
-    "message_original": "The ruins of San Francisco simply beggars description — utter desolation for 7 miles. Geo. P. Todd",
-    "message_translation": "",
-    "caption": "Refugees on the way to Ferry Bldg., after the San Francisco earthquake and fire, April 18, 1906.",
-    "note": "Mailed from San Francisco, July 25, 1906, to Master Emerson Henry, 18th St. & Livingston Ave., Columbus, Ohio — the same recipient and mailing date as this section's Card 06, likely two cards from the same batch sent to a nephew.",
-    "confidence": "confirmed",
-    "reasoning": "The Ferry Building is a well-documented, iconic San Francisco landmark named directly in the caption.",
-    "pin": {
-      "x": 1508,
-      "y": 616,
-      "angle": 340,
-      "fov": 18,
-      "length": 120
-    }
-  },
-  {
-    "id": "08",
-    "section": "ruins",
-    "image": "images/08_ruins.jpg",
-    "image_alt": null,
-    "postal_image": null,
-    "language": "English",
-    "message_original": "Every thing reduced to ashes, brick and scrap iron; nothing more. I have seen it all. M.H.S.",
-    "message_translation": "",
-    "caption": "Grace Church, California St., San Francisco. After the Earthquake & Fire Disaster of April 18, '06.",
-    "note": "Publisher imprint reads “Milwaukee, No. [partially illegible]” — likely E.C. Kropp, consistent with other Milwaukee-published cards in this collection. A small pencil note, “Fairmont Hotel,” appears in the left margin, referencing the neighboring Nob Hill landmark. Mailed from Oakland, Cal., August 18, 1906, to Mr. H.C. Darrell, 17 Dana St., Cambridge, Mass.",
-    "confidence": "confirmed",
-    "reasoning": "Grace Church's California Street, Nob Hill location is well documented and named directly in the caption.",
-    "pin": {
-      "x": 1200,
-      "y": 455,
-      "angle": 75,
-      "fov": 20,
-      "length": 140
-    }
-  },
-  {
-    "id": "09",
-    "section": "ruins",
-    "image": "images/09_ruins.jpg",
-    "image_alt": null,
-    "postal_image": null,
-    "language": "English",
-    "message_original": "Dear Edna, 7/25/1906. $20,000 had been expended on this and now the contractor is suing for the rest — another $20,000. They ought to sue him for it is a total wreck. The house farther [up the street] — temple & masonic hall almost totally ruined also. Expect to leave for Ohio on next Tuesday. Love to all. Horace.",
-    "message_translation": "",
-    "caption": "Temple Beth Israel and Scottish Rites, south side Geary bet. Fillmore and Steiner streets, after Earthquake",
-    "note": "Publisher: S. Bieber, Publisher, San Francisco (same publisher as the City Hall card in Lives Upended). Mailed from San Francisco, July 1906, to Miss Edna Porter, Kirksville, Mo.",
-    "confidence": "confirmed",
-    "reasoning": "Caption gives a precise location — Geary Street between Fillmore and Steiner — in the Western Addition.",
-    "pin": {
-      "x": 970,
-      "y": 404,
-      "angle": 160,
-      "fov": 16,
-      "length": 100
-    }
-  },
-  {
-    "id": "10",
-    "section": "ruins",
-    "image": "images/10_ruins.jpg",
-    "image_alt": null,
-    "postal_image": null,
-    "language": "English",
-    "message_original": "These modern Bldgs stood fire & quake, but were completely gutted inside. Everything from top story down is in the Basement. Fred.",
-    "message_translation": "",
-    "caption": "217. Chronicle, Mutual Savings and Call Buildings.",
-    "note": "Publisher: Richard Behrendt, Publisher, San Francisco. Mailed from Oakland, Cal., July 19, 1906, to Mr. H.S. Hathaway, Box 498, [Providence], R.I.",
-    "confidence": "confirmed",
-    "reasoning": "The Market/Kearny “Newspaper Row” intersection was established very early in this project from this same photograph.",
-    "pin": {
-      "x": 1287.5,
-      "y": 633.2,
-      "angle": 50,
-      "fov": 14,
-      "length": 115
-    }
-  },
-  {
-    "id": "11",
-    "section": "ruins",
-    "image": "images/11_ruins.jpg",
-    "image_alt": null,
-    "postal_image": null,
-    "language": "English",
-    "message_original": "6/11/06. The church is condemned and is being taken down but the mission is being used as a parochial school. Am going to Napa on Thursday for a week. [signature uncertain — possibly A. Morritt]",
-    "message_translation": "",
-    "caption": "Mission Dolores, San Francisco, Cal. Not destroyed by the earthquake and fire of April 18, 1906.",
-    "note": "Copyrighted by the Rieder-Cardinell Co.; address side imprint reads M. Rieder, Pub., Los Angeles, Cal. Mailed from San Francisco, June 12, 1906, to Mrs. A.T. Wells, 4 Arlington Pl., Haverhill, Mass.",
-    "confidence": "confirmed",
-    "reasoning": "Mission Dolores is a well-documented historic landmark at 16th and Dolores Streets — notable here as one of the few structures the caption states survived intact.",
-    "pin": {
-      "x": 1232,
-      "y": 850,
-      "angle": 200,
-      "fov": 18,
-      "length": 100
-    }
+    "pin": null,
+    "order": 6
   },
   {
     "id": "01",
@@ -560,70 +259,206 @@
       "angle": 80,
       "fov": 30,
       "length": 180
-    }
-  },
-  {
-    "id": "05",
-    "section": "rebuild",
-    "image": "images/05_rebuild.jpg",
-    "image_alt": null,
-    "postal_image": null,
-    "language": "English",
-    "message_original": "Flood Bldg: gutted by fire. Being rapidly restored. My daughter attended the Lincoln school. A total loss including fine bronze statue of Lincoln. 3-28-'07",
-    "message_translation": "",
-    "caption": "Lincoln School and the New Flood Building at Market and Powell Streets, San Francisco, after the fire, April 18, 1906.",
-    "note": "Copyrighted 1906 by the Rieder-Cardinell Co.; the address side carries the M. Rieder, Pub., Los Angeles imprint. Mailed from San Francisco, March 29, 1907, to Armand L. Harris, 508 E. South St., South Bend, Indiana.",
-    "confidence": "confirmed",
-    "reasoning": "Market and Powell Streets are named directly in the caption — the Flood Building still stands there today.",
-    "pin": {
-      "x": 1266,
-      "y": 629,
-      "angle": 230,
-      "fov": 16,
-      "length": 100
-    }
-  },
-  {
-    "id": "09",
-    "section": "rebuild",
-    "image": "images/09_rebuild.jpg",
-    "image_alt": null,
-    "postal_image": null,
-    "language": "English",
-    "message_original": "Dear Miss Morgan, a little disfigured, but still in the ring. — [signature uncertain]",
-    "message_translation": "",
-    "caption": "Washington St. near Custom House, San Francisco. After the fire disaster of April 18, '06.",
-    "note": "Publisher: E.C. Kropp, Publ., Milwaukee (Series A1, no. 2229). Mailed from San Francisco, August 1, 1906, to Miss J. Morgan, care of Sam'l Leask (surname approximate), Santa Cruz, Cal.",
-    "confidence": "confirmed",
-    "reasoning": "Washington Street near the historic U.S. Custom House (Jackson Square area) is named directly in the caption.",
-    "pin": {
-      "x": 1360,
-      "y": 531,
-      "angle": 40,
-      "fov": 18,
-      "length": 110
-    }
+    },
+    "order": 1
   },
   {
     "id": "03",
-    "section": "quake",
-    "image": "images/03_quake.jpg",
+    "section": "ruins",
+    "image": "images/03_ruins.jpg",
     "image_alt": null,
     "postal_image": null,
     "language": "English",
-    "message_original": "Aug 22. 06. This looks much better than Frisco at the present time. A.R.",
+    "message_original": "M.W.H. — Just visited the ruins of San Francisco. On to L.A. this p.m. San Francisco. Both well. Fine time. J.M.C.",
     "message_translation": "",
-    "caption": "San Francisco, California. Looking down Market Street from Call Building.",
-    "note": "Photographed and published by Charles Weidner, San Francisco. Card no. 127. Printed in Germany. Oakland to Lakeport, Cal.; Aug. 23. A pre-earthquake view, used on the exhibit's title page to show the city as it looked before April 18. Image taken from the exhibit PDF — no separate scan has been supplied and the back has not been examined.",
+    "caption": "Looking up Post Street showing St. Francis Hotel after the disaster, April 18, 1906. San Francisco, California.",
+    "note": "Photographer: Charles Weidner, Photographer, San Francisco (No. 217). Printed in Germany. Mailed from San Francisco, November 4, 1906, to Mr. G.F. Hamilton, Burlingham, Sullivan Co., N.Y.",
     "confidence": "confirmed",
-    "reasoning": "Caption names the vantage directly — the Call Building at Market and Third, looking northeast down Market Street toward the Ferry Building.",
+    "reasoning": "Post Street and the St. Francis Hotel (on Union Square) are named directly in the caption — a well-documented San Francisco landmark.",
     "pin": {
-      "x": 1280,
-      "y": 640,
+      "x": 1296,
+      "y": 574,
+      "angle": 350,
+      "fov": 16,
+      "length": 110
+    },
+    "order": 2
+  },
+  {
+    "id": "04",
+    "section": "ruins",
+    "image": "images/04_ruins.jpg",
+    "image_alt": null,
+    "postal_image": null,
+    "language": "English",
+    "message_original": "L.A. 7/20. Arrived safe and sound. Spent last Mon in Frisco. The city is practically in ruins. I am in love with this place and the school is elegant. Write and tell me all the D.M. news. Doc.",
+    "message_translation": "",
+    "caption": "Montgomery and California Sts., showing Merchant's Exchange Bldg., San Francisco, Cal., after the fire, April 18-20, 1906",
+    "note": "Publisher: M. Rieder, Pub., Los Angeles, Cal. and Dresden (No. 6034). Mailed from Los Angeles, September 21, 1907, to Clarence M. Overland (surname approximate), Des Moines, Iowa — confirming \"D.M.\" in the message as Des Moines. A pencil note \"C.G.W. Ry Co.\" (likely Chicago Great Western Railway) appears on the back.",
+    "confidence": "confirmed",
+    "reasoning": "Montgomery and California Streets are named directly in the caption — a well-documented Financial District intersection.",
+    "pin": {
+      "x": 1309,
+      "y": 518,
+      "angle": 250,
+      "fov": 16,
+      "length": 100
+    },
+    "order": 3
+  },
+  {
+    "id": "07",
+    "section": "ruins",
+    "image": "images/07_ruins.jpg",
+    "image_alt": null,
+    "postal_image": null,
+    "language": "English",
+    "message_original": "The ruins of San Francisco simply beggars description — utter desolation for 7 miles. Geo. P. Todd",
+    "message_translation": "",
+    "caption": "Refugees on the way to Ferry Bldg., after the San Francisco earthquake and fire, April 18, 1906.",
+    "note": "Mailed from San Francisco, July 25, 1906, to Master Emerson Henry, 18th St. & Livingston Ave., Columbus, Ohio — the same recipient and mailing date as this section's Card 06, likely two cards from the same batch sent to a nephew.",
+    "confidence": "confirmed",
+    "reasoning": "The Ferry Building is a well-documented, iconic San Francisco landmark named directly in the caption.",
+    "pin": {
+      "x": 1508,
+      "y": 616,
+      "angle": 340,
+      "fov": 18,
+      "length": 120
+    },
+    "order": 4
+  },
+  {
+    "id": "05",
+    "section": "ruins",
+    "image": "images/05_ruins.jpg",
+    "image_alt": null,
+    "postal_image": null,
+    "language": "English",
+    "message_original": "The destruction is indescribable. No one who has not seen it can form any opinion. Kind regards, A.C.B.",
+    "message_translation": "",
+    "caption": "Ruins Temple Emanuel and surrounding buildings after the fire of April 18-19-20, 1906. San Francisco, Cal.",
+    "note": "Publisher: M. Rieder, Pub., Los Angeles, Cal. Mailed to Mr. Geo. B. Conrad, Temple Iron Co., Box 233, Reading, Pa. No postage stamp is affixed despite the printed \"Place stamp here\" box being otherwise blank — worth a note for the philatelic side of the exhibit. A later collector's inventory code (\"1995 426 RPPC\") appears in pencil, unrelated to the original mailing.",
+    "confidence": "confirmed",
+    "reasoning": "Temple Emanu-El's historic location (then at Sutter and Powell Streets) is well documented and named directly in the caption.",
+    "pin": {
+      "x": 1283,
+      "y": 565,
+      "angle": 340,
+      "fov": 16,
+      "length": 100
+    },
+    "order": 5
+  },
+  {
+    "id": "06",
+    "section": "ruins",
+    "image": "images/06_ruins.jpg",
+    "image_alt": null,
+    "postal_image": null,
+    "language": "English",
+    "message_original": "Dear Emerson, Aunt Lou saw this very spot. These buildings are all gutted by fire & words simply fail to describe this dreadful calamity. Am glad yet sorry to see it —",
+    "message_translation": "",
+    "caption": "Third Street South from Market. Examiner Building to Left; Call Building to Right, and Aronson Building in Rear, Gutted by Fire, but Walls Uninjured. Destruction of San Francisco by Fire, April 18, 1906.",
+    "note": "Publisher: Edw. H. Mitchell, San Francisco (No. 116). Mailed from San Francisco, July 25, 1906, to Master Emerson Henry, 18th St. & Livingston Ave., Columbus, Ohio.",
+    "confidence": "confirmed",
+    "reasoning": "Third and Market Streets is the same well-documented \"Newspaper Row\" intersection (Call Building, etc.) established very early in this project.",
+    "pin": {
+      "x": 1300,
+      "y": 620,
+      "angle": 60,
+      "fov": 18,
+      "length": 120
+    },
+    "order": 6
+  },
+  {
+    "id": "08",
+    "section": "ruins",
+    "image": "images/08_ruins.jpg",
+    "image_alt": null,
+    "postal_image": null,
+    "language": "English",
+    "message_original": "Every thing reduced to ashes, brick and scrap iron; nothing more. I have seen it all. M.H.S.",
+    "message_translation": "",
+    "caption": "Grace Church, California St., San Francisco. After the Earthquake & Fire Disaster of April 18, '06.",
+    "note": "Publisher imprint reads “Milwaukee, No. [partially illegible]” — likely E.C. Kropp, consistent with other Milwaukee-published cards in this collection. A small pencil note, “Fairmont Hotel,” appears in the left margin, referencing the neighboring Nob Hill landmark. Mailed from Oakland, Cal., August 18, 1906, to Mr. H.C. Darrell, 17 Dana St., Cambridge, Mass.",
+    "confidence": "confirmed",
+    "reasoning": "Grace Church's California Street, Nob Hill location is well documented and named directly in the caption.",
+    "pin": {
+      "x": 1200,
+      "y": 455,
+      "angle": 75,
+      "fov": 20,
+      "length": 140
+    },
+    "order": 7
+  },
+  {
+    "id": "09",
+    "section": "ruins",
+    "image": "images/09_ruins.jpg",
+    "image_alt": null,
+    "postal_image": null,
+    "language": "English",
+    "message_original": "Dear Edna, 7/25/1906. $20,000 had been expended on this and now the contractor is suing for the rest — another $20,000. They ought to sue him for it is a total wreck. The house farther [up the street] — temple & masonic hall almost totally ruined also. Expect to leave for Ohio on next Tuesday. Love to all. Horace.",
+    "message_translation": "",
+    "caption": "Temple Beth Israel and Scottish Rites, south side Geary bet. Fillmore and Steiner streets, after Earthquake",
+    "note": "Publisher: S. Bieber, Publisher, San Francisco (same publisher as the City Hall card in Lives Upended). Mailed from San Francisco, July 1906, to Miss Edna Porter, Kirksville, Mo.",
+    "confidence": "confirmed",
+    "reasoning": "Caption gives a precise location — Geary Street between Fillmore and Steiner — in the Western Addition.",
+    "pin": {
+      "x": 970,
+      "y": 404,
+      "angle": 160,
+      "fov": 16,
+      "length": 100
+    },
+    "order": 8
+  },
+  {
+    "id": "10",
+    "section": "ruins",
+    "image": "images/10_ruins.jpg",
+    "image_alt": null,
+    "postal_image": null,
+    "language": "English",
+    "message_original": "These modern Bldgs stood fire & quake, but were completely gutted inside. Everything from top story down is in the Basement. Fred.",
+    "message_translation": "",
+    "caption": "217. Chronicle, Mutual Savings and Call Buildings.",
+    "note": "Publisher: Richard Behrendt, Publisher, San Francisco. Mailed from Oakland, Cal., July 19, 1906, to Mr. H.S. Hathaway, Box 498, [Providence], R.I.",
+    "confidence": "confirmed",
+    "reasoning": "The Market/Kearny “Newspaper Row” intersection was established very early in this project from this same photograph.",
+    "pin": {
+      "x": 1287.5,
+      "y": 633.2,
       "angle": 50,
-      "fov": 22,
-      "length": 170
-    }
+      "fov": 14,
+      "length": 115
+    },
+    "order": 9
+  },
+  {
+    "id": "11",
+    "section": "ruins",
+    "image": "images/11_ruins.jpg",
+    "image_alt": null,
+    "postal_image": null,
+    "language": "English",
+    "message_original": "6/11/06. The church is condemned and is being taken down but the mission is being used as a parochial school. Am going to Napa on Thursday for a week. [signature uncertain — possibly A. Morritt]",
+    "message_translation": "",
+    "caption": "Mission Dolores, San Francisco, Cal. Not destroyed by the earthquake and fire of April 18, 1906.",
+    "note": "Copyrighted by the Rieder-Cardinell Co.; address side imprint reads M. Rieder, Pub., Los Angeles, Cal. Mailed from San Francisco, June 12, 1906, to Mrs. A.T. Wells, 4 Arlington Pl., Haverhill, Mass.",
+    "confidence": "confirmed",
+    "reasoning": "Mission Dolores is a well-documented historic landmark at 16th and Dolores Streets — notable here as one of the few structures the caption states survived intact.",
+    "pin": {
+      "x": 1232,
+      "y": 850,
+      "angle": 200,
+      "fov": 18,
+      "length": 100
+    },
+    "order": 10
   },
   {
     "id": "01",
@@ -644,6 +479,203 @@
       "angle": 100,
       "fov": 32,
       "length": 190
-    }
+    },
+    "order": 1
+  },
+  {
+    "id": "02",
+    "section": "abroad",
+    "image": "images/02_abroad.jpg",
+    "postal_image": null,
+    "language": "French",
+    "message_original": "Nous venons de visiter Frisco. C'est très interessant. 1/3 de la ville est en ruine. Bonjour à Mme Duverne. H. Duval",
+    "message_translation": "We just visited Frisco. It's very interesting. A third of the city is in ruins. Regards to Mrs. Duverne. H. Duval",
+    "caption": "Lick House Entrance, Bullock & Jones Building & San Francisco Savings Union after the great fire of April 18th 1906",
+    "note": "Publisher: Richard Behrendt, Publisher, San Francisco (card no. 274), printed in Germany. Mailed from San Francisco to Monsieur O. Duceux (surname uncertain), Rue St. Gilles, Albertville, Somme, France — a French visitor's own account of touring the ruins, sent home. Bears a 2-cent Washington stamp (letter rate).",
+    "confidence": "confirmed",
+    "reasoning": "The Lick House was a well-documented hotel on Montgomery Street between Post and Sutter; pin placed at that historic address.",
+    "pin": {
+      "x": 1296,
+      "y": 510,
+      "angle": 0,
+      "fov": 16,
+      "length": 110
+    },
+    "order": 2
+  },
+  {
+    "id": "03",
+    "section": "abroad",
+    "image": "images/03_abroad.jpg",
+    "postal_image": null,
+    "language": "French",
+    "message_original": "Voilà mon cher cousin et cousine, c'est parmi ces ruines que je me balade tous les jours, aveuglé par la poussière. Envoie-moi un mot et n'oublie pas de me dire qui est la jeune fille qui m'attend au beau pays de Brignoles. À bientôt. [signature uncertain — possibly J. Homs]",
+    "message_translation": "Here I am, my dear cousin(s) — it's among these ruins that I stroll every day, blinded by the dust. Send me a note and don't forget to tell me who is the young girl waiting for me in the beautiful land of Brignoles. See you soon. [signature uncertain]",
+    "caption": "The Donohue Fountain, San Francisco, Cal., after the earthquake and fire, April 18, 1906",
+    "note": "Publisher: M. Rieder, Pub., Los Angeles, Cal. A stamp reading \"Consulat de France, San Francisco\" is printed/applied on the front — a distinctive French-consulate connection worth highlighting. Mailed from Vallejo, Cal., May 13, 1906, to Monsieur Y. [surname uncertain], Constructeur de Voitures, Pontrieux, Côtes-du-Nord, France. The postage stamp appears to have been removed from the back at some point, a common fate for collectible stamps.",
+    "confidence": "confirmed",
+    "reasoning": "The Donahue Monument (\"Mechanics Monument\") stood at the well-documented intersection of Market, Battery, and Bush Streets.",
+    "pin": {
+      "x": 1402,
+      "y": 574,
+      "angle": 200,
+      "fov": 18,
+      "length": 100
+    },
+    "order": 3
+  },
+  {
+    "id": "04",
+    "section": "abroad",
+    "image": "images/04_abroad.jpg",
+    "image_alt": null,
+    "postal_image": null,
+    "language": "Welsh",
+    "message_original": "[Welsh original not yet transcribed]",
+    "message_translation": "So I am unable to tell you anything, so I would advise you and Pengroes to stay here until we find out from Jack. Send my regards to VG and that wife he is XXXX. Well here I am having seen many fiascos/San Fransisco(?) and I have been promised a job here ^in XXXXXX^. I haven’t tried the Union(?) yet.",
+    "caption": "Ruins of St. Ignatius Church, Van Ness Ave. — San Francisco in Ruins, April 18, 1906. (No. 76 / 109826)",
+    "note": "Publisher: I. Scheff & Bros., San Francisco & Berlin. Mailed from San Francisco, December 5, 1906, to Mr. William J. Jones, Slatington, Eldorado Co., Cal. Language identified as Welsh and translated with help from Reddit; XXXX marks words the translators could not read.",
+    "confidence": "confirmed",
+    "reasoning": "St. Ignatius Church's Van Ness Avenue location is well documented historically and named directly in the caption.",
+    "pin": {
+      "x": 1104.9,
+      "y": 509.9,
+      "angle": 340,
+      "fov": 18,
+      "length": 100
+    },
+    "order": 4
+  },
+  {
+    "id": "01",
+    "section": "rebuild",
+    "image": "images/01_rebuild.jpg",
+    "image_alt": null,
+    "postal_image": null,
+    "language": "English",
+    "message_original": "Hello Kid. How's the boy? I'm earthquake proof so am still living. How is everybody? Give my regards to the folks. Bill J.",
+    "message_translation": "",
+    "caption": "Burning Wharfs, San Francisco Bay in Distance. Telegraph Hill to left. April 18th, 1906.",
+    "note": "Publisher: O. Newman, Los Angeles, Cal. Mailed to Chester M. Witbeck, Middleboro, Mass.",
+    "confidence": "confirmed",
+    "reasoning": "Telegraph Hill is a well-documented San Francisco landmark named directly in the caption.",
+    "pin": {
+      "x": 1402,
+      "y": 467,
+      "angle": 60,
+      "fov": 22,
+      "length": 130
+    },
+    "order": 1
+  },
+  {
+    "id": "02",
+    "section": "rebuild",
+    "image": "images/02_rebuild.jpg",
+    "image_alt": null,
+    "postal_image": null,
+    "language": "English",
+    "message_original": "My dear friends - San Francisco is a wreck-sure. It's a pity. Are rebuilding rapidly tho. Look out for a box of oranges will be several days getting there. E. Wessels.",
+    "message_translation": "",
+    "caption": "View of San Francisco, Cal., during the big fire, April 18-20, 1906 (No. 67)",
+    "note": "Copyrighted by the Rieder-Cardinell Co., Los Angeles and Oakland; address side imprint reads M. Rieder, Pub., Los Angeles, Cal. Mailed from San Francisco, June 27, 1906, to Mr. & Mrs. Henry Graf, Washington Ave., Evansville, Indiana.",
+    "confidence": "inferred",
+    "reasoning": "An elevated view of downtown during the fire with no cross street named in the caption.",
+    "pin": {
+      "x": 1250,
+      "y": 480,
+      "angle": 100,
+      "fov": 28,
+      "length": 140
+    },
+    "order": 2
+  },
+  {
+    "id": "04",
+    "section": "rebuild",
+    "image": "images/04_rebuild.jpg",
+    "image_alt": null,
+    "postal_image": null,
+    "language": "English",
+    "message_original": "Everything is being rebuilt here with wonderful energy. R.W.Jr. June 22/07",
+    "message_translation": "",
+    "caption": "The terrible fire of April 18, 1906. San Francisco, California. (No. 212)",
+    "note": "Photographer: Charles Weidner, Photographer, San Francisco. Printed in Germany. Mailed from San Francisco, June 22, 1907, to Robert White, M.D., 321 Hanover St., Boston, Mass. — over a year after the disaster, directly commenting on the rebuilding effort.",
+    "confidence": "inferred",
+    "reasoning": "An elevated view of the burning city and surrounding neighborhood with no cross street named in the caption.",
+    "pin": {
+      "x": 1200,
+      "y": 500,
+      "angle": 90,
+      "fov": 26,
+      "length": 130
+    },
+    "order": 3
+  },
+  {
+    "id": "05",
+    "section": "rebuild",
+    "image": "images/05_rebuild.jpg",
+    "image_alt": null,
+    "postal_image": null,
+    "language": "English",
+    "message_original": "Flood Bldg: gutted by fire. Being rapidly restored. My daughter attended the Lincoln school. A total loss including fine bronze statue of Lincoln. 3-28-'07",
+    "message_translation": "",
+    "caption": "Lincoln School and the New Flood Building at Market and Powell Streets, San Francisco, after the fire, April 18, 1906.",
+    "note": "Copyrighted 1906 by the Rieder-Cardinell Co.; the address side carries the M. Rieder, Pub., Los Angeles imprint. Mailed from San Francisco, March 29, 1907, to Armand L. Harris, 508 E. South St., South Bend, Indiana.",
+    "confidence": "confirmed",
+    "reasoning": "Market and Powell Streets are named directly in the caption — the Flood Building still stands there today.",
+    "pin": {
+      "x": 1266,
+      "y": 629,
+      "angle": 230,
+      "fov": 16,
+      "length": 100
+    },
+    "order": 4
+  },
+  {
+    "id": "08",
+    "section": "rebuild",
+    "image": "images/08_rebuild.jpg",
+    "image_alt": null,
+    "postal_image": "images/08_rebuild_back-pub.jpg",
+    "language": "English",
+    "message_original": "One year after, taken April 18, 1907. Sent you 2# candy via W.F.& Co. yesterday; mailed your glasses this morning and will write you a long letter from \"Wyn.\" Cannon. Hope me a live hotel Cecil, Weiseh, will be this Tuesday - Tony",
+    "message_translation": "",
+    "caption": "(No printed caption — handwritten \"One year after, taken April 18, 1907\")",
+    "note": "Divided-back postcard (post-1907 style). Postmarked San Francisco, November 21, 1907, to Miss M.M. Burchard, San Ardo, Monterey Co., Cal. — a full year and a half after the disaster, showing substantial rebuilding already underway downtown.",
+    "confidence": "inferred",
+    "reasoning": "An elevated downtown view with no cross street named; the skyline resembles other elevated vantages in this collection, but no landmark confirms an exact position.",
+    "pin": {
+      "x": 1230,
+      "y": 460,
+      "angle": 95,
+      "fov": 24,
+      "length": 130
+    },
+    "order": 5
+  },
+  {
+    "id": "09",
+    "section": "rebuild",
+    "image": "images/09_rebuild.jpg",
+    "image_alt": null,
+    "postal_image": null,
+    "language": "English",
+    "message_original": "Dear Miss Morgan, a little disfigured, but still in the ring. — [signature uncertain]",
+    "message_translation": "",
+    "caption": "Washington St. near Custom House, San Francisco. After the fire disaster of April 18, '06.",
+    "note": "Publisher: E.C. Kropp, Publ., Milwaukee (Series A1, no. 2229). Mailed from San Francisco, August 1, 1906, to Miss J. Morgan, care of Sam'l Leask (surname approximate), Santa Cruz, Cal.",
+    "confidence": "confirmed",
+    "reasoning": "Washington Street near the historic U.S. Custom House (Jackson Square area) is named directly in the caption.",
+    "pin": {
+      "x": 1360,
+      "y": 531,
+      "angle": 40,
+      "fov": 18,
+      "length": 110
+    },
+    "order": 6
   }
 ]

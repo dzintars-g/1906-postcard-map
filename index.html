@@ -300,10 +300,14 @@ let SORTED_DATA = [];
 let activeFilter = null; // null = show every chapter
 
 fetch('data.json').then(r => r.json()).then(data => {
+  // Chapter first, then each card's "order" within that chapter. "order" is set
+  // in data.json so the sequence can be changed without renaming files or ids;
+  // a card with no "order" falls back to its id number.
   data.sort((a, b) => {
     const sa = SECTION_SEQUENCE.indexOf(a.section), sb = SECTION_SEQUENCE.indexOf(b.section);
     if (sa !== sb) return sa - sb;
-    return parseInt(a.id, 10) - parseInt(b.id, 10);
+    const oa = a.order ?? parseInt(a.id, 10), ob = b.order ?? parseInt(b.id, 10);
+    return oa - ob;
   });
   SORTED_DATA = data;
 
